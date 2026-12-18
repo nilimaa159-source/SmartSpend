@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Edit Expense - SmartSpend</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fb;
+            padding: 30px;
+            color: #222;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            color: #263b70;
+        }
+
+        .subtitle {
+            color: #777;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: 500;
+        }
+
+        input, select, textarea {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            background: #263b70;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #39579c;
+        }
+
+        a {
+            margin-left: 15px;
+            color: #666;
+            text-decoration: none;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Edit Expense</h1>
+
+    <p class="subtitle">
+        Update your transaction details.
+    </p>
+
+    <form method="POST">
+        <input type="hidden"
+       name="csrf_token"
+       value="{{ csrf_token() }}">
+
+        <label>Merchant Name</label>
+
+        <input type="text"
+               name="merchant"
+               value="{{ expense.merchant or '' }}"
+               placeholder="Enter merchant name">
+
+        <label>Category</label>
+
+        <select name="category">
+
+            {% for category in [
+                "Food",
+                "Shopping",
+                "Transport",
+                "Rent",
+                "Entertainment",
+                "Education",
+                "Other"
+            ] %}
+
+            <option value="{{ category }}"
+                {% if expense.category == category %}
+                    selected
+                {% endif %}>
+
+                {{ category }}
+
+            </option>
+
+            {% endfor %}
+
+        </select>
+
+        <label>Amount (KRW)</label>
+
+        <input type="number"
+               name="amount"
+               value="{{ expense.amount }}"
+               min="1"
+               required>
+
+        <label>Transaction Date</label>
+
+        <input type="date"
+               name="date"
+               value="{{ expense.date }}"
+               required>
+
+        <label>Description</label>
+
+        <textarea name="description"
+                  rows="4"
+                  placeholder="Enter purchase details">{{ expense.description or '' }}</textarea>
+
+        <button type="submit">
+            Save Changes
+        </button>
+
+        <a href="/">Cancel</a>
+
+    </form>
+
+</div>
+
+</body>
+</html>

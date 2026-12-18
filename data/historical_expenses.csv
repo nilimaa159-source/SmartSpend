@@ -1,0 +1,1681 @@
+id,date,category,merchant,amount,description
+1,2024-01-01,Rent,Apartment,348000,Simulated monthly rent
+2,2024-01-01,Food,Restaurant,6600,Simulated transaction
+3,2024-01-01,Food,Restaurant,24400,Simulated transaction
+4,2024-01-02,Entertainment,Game Center,21500,Simulated transaction
+5,2024-01-02,Shopping,Daiso,16400,Simulated transaction
+6,2024-01-03,Food,Cafe,24900,Simulated transaction
+7,2024-01-03,Education,Stationery Store,45800,Simulated transaction
+8,2024-01-03,Food,CU,4800,Simulated transaction
+9,2024-01-03,Transport,Subway,2300,Simulated transaction
+10,2024-01-04,Entertainment,Netflix,15100,Simulated transaction
+11,2024-01-05,Food,CU,26700,Simulated transaction
+12,2024-01-05,Food,Cafe,25900,Simulated transaction
+13,2024-01-05,Transport,Subway,3000,Simulated transaction
+14,2024-01-06,Transport,Bus,6300,Simulated transaction
+15,2024-01-07,Food,Restaurant,12700,Simulated transaction
+16,2024-01-07,Other,Pharmacy,13500,Simulated transaction
+17,2024-01-09,Entertainment,Netflix,19400,Simulated transaction
+18,2024-01-10,Food,Cafe,14200,Simulated transaction
+19,2024-01-10,Food,Restaurant,17100,Simulated transaction
+20,2024-01-11,Food,CU,11900,Simulated transaction
+21,2024-01-11,Transport,Taxi,3900,Simulated transaction
+22,2024-01-11,Transport,Subway,5100,Simulated transaction
+23,2024-01-12,Shopping,Coupang,20700,Simulated transaction
+24,2024-01-12,Food,CU,21100,Simulated transaction
+25,2024-01-13,Transport,Subway,4900,Simulated transaction
+26,2024-01-13,Transport,Taxi,5300,Simulated transaction
+27,2024-01-14,Other,Convenience Store,2500,Simulated transaction
+28,2024-01-14,Transport,Bus,6300,Simulated transaction
+29,2024-01-14,Transport,Taxi,4600,Simulated transaction
+30,2024-01-14,Food,Restaurant,8800,Simulated transaction
+31,2024-01-14,Shopping,Shopping Mall,42300,Simulated transaction
+32,2024-01-15,Transport,Taxi,2500,Simulated transaction
+33,2024-01-15,Entertainment,Netflix,27700,Simulated transaction
+34,2024-01-15,Shopping,Coupang,26800,Simulated transaction
+35,2024-01-15,Food,CU,22100,Simulated transaction
+36,2024-01-16,Other,Pharmacy,19200,Simulated transaction
+37,2024-01-16,Food,CU,23100,Simulated transaction
+38,2024-01-16,Education,Stationery Store,39600,Simulated transaction
+39,2024-01-16,Food,Restaurant,14000,Simulated transaction
+40,2024-01-18,Transport,Bus,5800,Simulated transaction
+41,2024-01-18,Other,Pharmacy,11400,Simulated transaction
+42,2024-01-18,Shopping,Shopping Mall,64700,Simulated transaction
+43,2024-01-18,Other,Pharmacy,13100,Simulated transaction
+44,2024-01-19,Other,Convenience Store,17500,Simulated transaction
+45,2024-01-19,Education,Stationery Store,13800,Simulated transaction
+46,2024-01-19,Food,CU,15100,Simulated transaction
+47,2024-01-20,Transport,Bus,3500,Simulated transaction
+48,2024-01-21,Food,Cafe,5300,Simulated transaction
+49,2024-01-22,Food,CU,14800,Simulated transaction
+50,2024-01-24,Entertainment,Cinema,8700,Simulated transaction
+51,2024-01-24,Transport,Bus,5700,Simulated transaction
+52,2024-01-24,Food,CU,23200,Simulated transaction
+53,2024-01-24,Food,Cafe,20200,Simulated transaction
+54,2024-01-26,Food,Restaurant,19600,Simulated transaction
+55,2024-01-26,Entertainment,Cinema,29000,Simulated transaction
+56,2024-01-26,Transport,Taxi,2500,Simulated transaction
+57,2024-01-27,Shopping,Daiso,20700,Simulated transaction
+58,2024-01-28,Food,Cafe,18900,Simulated transaction
+59,2024-01-28,Food,CU,13000,Simulated transaction
+60,2024-01-29,Food,CU,18700,Simulated transaction
+61,2024-01-29,Entertainment,Game Center,8800,Simulated transaction
+62,2024-01-29,Food,Cafe,3700,Simulated transaction
+63,2024-01-31,Food,Restaurant,20100,Simulated transaction
+64,2024-02-01,Education,Stationery Store,18100,Simulated transaction
+65,2024-02-01,Food,Restaurant,8900,Simulated transaction
+66,2024-02-01,Rent,Apartment,271800,Simulated monthly rent
+67,2024-02-01,Education,Bookstore,22800,Simulated transaction
+68,2024-02-02,Transport,Taxi,4200,Simulated transaction
+69,2024-02-02,Food,Restaurant,7700,Simulated transaction
+70,2024-02-02,Other,Pharmacy,9400,Simulated transaction
+71,2024-02-03,Food,Restaurant,14900,Simulated transaction
+72,2024-02-04,Food,Cafe,4300,Simulated transaction
+73,2024-02-04,Entertainment,Cinema,18700,Simulated transaction
+74,2024-02-04,Food,CU,12400,Simulated transaction
+75,2024-02-04,Food,Cafe,8400,Simulated transaction
+76,2024-02-04,Transport,Bus,1700,Simulated transaction
+77,2024-02-05,Transport,Subway,2600,Simulated transaction
+78,2024-02-05,Food,Restaurant,7400,Simulated transaction
+79,2024-02-05,Transport,Taxi,4400,Simulated transaction
+80,2024-02-06,Food,Cafe,18400,Simulated transaction
+81,2024-02-06,Food,Restaurant,4100,Simulated transaction
+82,2024-02-08,Transport,Taxi,1800,Simulated transaction
+83,2024-02-08,Food,CU,14900,Simulated transaction
+84,2024-02-08,Food,Restaurant,4000,Simulated transaction
+85,2024-02-09,Food,CU,13200,Simulated transaction
+86,2024-02-10,Food,Restaurant,17400,Simulated transaction
+87,2024-02-10,Other,Pharmacy,4900,Simulated transaction
+88,2024-02-10,Food,CU,16100,Simulated transaction
+89,2024-02-10,Transport,Taxi,4400,Simulated transaction
+90,2024-02-10,Food,Cafe,9800,Simulated transaction
+91,2024-02-11,Transport,Bus,2800,Simulated transaction
+92,2024-02-11,Shopping,Daiso,8900,Simulated transaction
+93,2024-02-13,Entertainment,Cinema,3900,Simulated transaction
+94,2024-02-13,Food,CU,18200,Simulated transaction
+95,2024-02-13,Other,Pharmacy,12600,Simulated transaction
+96,2024-02-14,Shopping,Daiso,59000,Simulated transaction
+97,2024-02-14,Transport,Taxi,1200,Simulated transaction
+98,2024-02-14,Food,Cafe,6000,Simulated transaction
+99,2024-02-14,Food,CU,3300,Simulated transaction
+100,2024-02-15,Food,CU,11200,Simulated transaction
+101,2024-02-15,Food,CU,19000,Simulated transaction
+102,2024-02-17,Education,Bookstore,11900,Simulated transaction
+103,2024-02-17,Transport,Subway,2100,Simulated transaction
+104,2024-02-17,Other,Pharmacy,11800,Simulated transaction
+105,2024-02-18,Food,Restaurant,12600,Simulated transaction
+106,2024-02-19,Food,Cafe,5000,Simulated transaction
+107,2024-02-20,Entertainment,Netflix,9400,Simulated transaction
+108,2024-02-20,Food,Restaurant,11000,Simulated transaction
+109,2024-02-20,Food,CU,7900,Simulated transaction
+110,2024-02-22,Food,Restaurant,4000,Simulated transaction
+111,2024-02-23,Food,Cafe,12300,Simulated transaction
+112,2024-02-23,Transport,Taxi,3200,Simulated transaction
+113,2024-02-24,Food,Restaurant,6700,Simulated transaction
+114,2024-02-25,Transport,Taxi,1900,Simulated transaction
+115,2024-02-25,Transport,Subway,3900,Simulated transaction
+116,2024-02-25,Food,Cafe,7000,Simulated transaction
+117,2024-02-25,Other,Convenience Store,2500,Simulated transaction
+118,2024-02-25,Food,Restaurant,10900,Simulated transaction
+119,2024-02-26,Food,Restaurant,2300,Simulated transaction
+120,2024-02-26,Shopping,Shopping Mall,23500,Simulated transaction
+121,2024-02-27,Shopping,Shopping Mall,36800,Simulated transaction
+122,2024-02-27,Transport,Taxi,1900,Simulated transaction
+123,2024-02-28,Shopping,Shopping Mall,44600,Simulated transaction
+124,2024-02-28,Food,Cafe,9700,Simulated transaction
+125,2024-02-29,Food,Restaurant,18900,Simulated transaction
+126,2024-02-29,Other,Pharmacy,9000,Simulated transaction
+127,2024-02-29,Shopping,Coupang,34200,Simulated transaction
+128,2024-02-29,Food,Restaurant,16800,Simulated transaction
+129,2024-03-01,Shopping,Daiso,29300,Simulated transaction
+130,2024-03-01,Rent,Apartment,312100,Simulated monthly rent
+131,2024-03-01,Shopping,Shopping Mall,24200,Simulated transaction
+132,2024-03-02,Food,Cafe,21100,Simulated transaction
+133,2024-03-03,Food,CU,11700,Simulated transaction
+134,2024-03-03,Food,CU,6900,Simulated transaction
+135,2024-03-03,Food,CU,16500,Simulated transaction
+136,2024-03-03,Transport,Bus,4600,Simulated transaction
+137,2024-03-03,Shopping,Shopping Mall,27100,Simulated transaction
+138,2024-03-04,Shopping,Coupang,21600,Simulated transaction
+139,2024-03-04,Transport,Bus,2100,Simulated transaction
+140,2024-03-04,Transport,Bus,2600,Simulated transaction
+141,2024-03-05,Shopping,Shopping Mall,33400,Simulated transaction
+142,2024-03-05,Education,Bookstore,31000,Simulated transaction
+143,2024-03-05,Food,Restaurant,22100,Simulated transaction
+144,2024-03-05,Shopping,Shopping Mall,41300,Simulated transaction
+145,2024-03-06,Education,Stationery Store,30600,Simulated transaction
+146,2024-03-06,Transport,Taxi,5000,Simulated transaction
+147,2024-03-06,Shopping,Shopping Mall,56300,Simulated transaction
+148,2024-03-07,Transport,Taxi,3300,Simulated transaction
+149,2024-03-07,Transport,Taxi,4900,Simulated transaction
+150,2024-03-08,Food,CU,11000,Simulated transaction
+151,2024-03-09,Food,Restaurant,18400,Simulated transaction
+152,2024-03-09,Food,CU,9400,Simulated transaction
+153,2024-03-10,Transport,Taxi,2900,Simulated transaction
+154,2024-03-10,Food,Restaurant,12300,Simulated transaction
+155,2024-03-10,Shopping,Daiso,11700,Simulated transaction
+156,2024-03-10,Food,Restaurant,14000,Simulated transaction
+157,2024-03-11,Transport,Taxi,2900,Simulated transaction
+158,2024-03-11,Transport,Subway,5200,Simulated transaction
+159,2024-03-11,Shopping,Daiso,39200,Simulated transaction
+160,2024-03-11,Other,Pharmacy,12800,Simulated transaction
+161,2024-03-12,Food,Restaurant,16800,Simulated transaction
+162,2024-03-12,Food,Restaurant,22100,Simulated transaction
+163,2024-03-12,Transport,Subway,2500,Simulated transaction
+164,2024-03-13,Education,Bookstore,27400,Simulated transaction
+165,2024-03-13,Transport,Taxi,1500,Simulated transaction
+166,2024-03-13,Food,Restaurant,6600,Simulated transaction
+167,2024-03-14,Food,Restaurant,13700,Simulated transaction
+168,2024-03-14,Food,Restaurant,12200,Simulated transaction
+169,2024-03-14,Food,Restaurant,10800,Simulated transaction
+170,2024-03-15,Other,Convenience Store,8300,Simulated transaction
+171,2024-03-15,Food,Cafe,4200,Simulated transaction
+172,2024-03-15,Food,CU,16300,Simulated transaction
+173,2024-03-16,Transport,Taxi,1600,Simulated transaction
+174,2024-03-17,Other,Pharmacy,2400,Simulated transaction
+175,2024-03-18,Food,CU,16400,Simulated transaction
+176,2024-03-18,Transport,Taxi,2900,Simulated transaction
+177,2024-03-18,Shopping,Daiso,47300,Simulated transaction
+178,2024-03-18,Food,Cafe,6000,Simulated transaction
+179,2024-03-19,Other,Pharmacy,2500,Simulated transaction
+180,2024-03-20,Transport,Subway,4200,Simulated transaction
+181,2024-03-20,Other,Pharmacy,4000,Simulated transaction
+182,2024-03-21,Entertainment,Game Center,5600,Simulated transaction
+183,2024-03-21,Food,Restaurant,21900,Simulated transaction
+184,2024-03-21,Transport,Taxi,3100,Simulated transaction
+185,2024-03-21,Food,Restaurant,20100,Simulated transaction
+186,2024-03-22,Food,Cafe,12600,Simulated transaction
+187,2024-03-22,Food,Restaurant,16900,Simulated transaction
+188,2024-03-23,Shopping,Daiso,57900,Simulated transaction
+189,2024-03-24,Shopping,Shopping Mall,65100,Simulated transaction
+190,2024-03-24,Other,Convenience Store,17400,Simulated transaction
+191,2024-03-25,Shopping,Shopping Mall,35700,Simulated transaction
+192,2024-03-25,Food,CU,5200,Simulated transaction
+193,2024-03-25,Food,Restaurant,9800,Simulated transaction
+194,2024-03-26,Transport,Taxi,4100,Simulated transaction
+195,2024-03-26,Food,Restaurant,12100,Simulated transaction
+196,2024-03-26,Food,CU,13000,Simulated transaction
+197,2024-03-27,Transport,Taxi,2700,Simulated transaction
+198,2024-03-27,Food,Cafe,10700,Simulated transaction
+199,2024-03-29,Transport,Subway,3100,Simulated transaction
+200,2024-03-30,Transport,Subway,4600,Simulated transaction
+201,2024-03-30,Transport,Bus,3500,Simulated transaction
+202,2024-03-30,Food,Cafe,9700,Simulated transaction
+203,2024-03-30,Food,Cafe,13400,Simulated transaction
+204,2024-03-31,Transport,Subway,4400,Simulated transaction
+205,2024-03-31,Other,Convenience Store,12000,Simulated transaction
+206,2024-03-31,Transport,Subway,3600,Simulated transaction
+207,2024-03-31,Food,CU,8300,Simulated transaction
+208,2024-04-01,Rent,Apartment,282300,Simulated monthly rent
+209,2024-04-02,Other,Pharmacy,10100,Simulated transaction
+210,2024-04-02,Transport,Taxi,3300,Simulated transaction
+211,2024-04-02,Food,Restaurant,10400,Simulated transaction
+212,2024-04-02,Other,Pharmacy,7100,Simulated transaction
+213,2024-04-03,Food,Restaurant,3000,Simulated transaction
+214,2024-04-04,Food,CU,4100,Simulated transaction
+215,2024-04-04,Transport,Taxi,2200,Simulated transaction
+216,2024-04-04,Transport,Subway,2000,Simulated transaction
+217,2024-04-04,Entertainment,Game Center,12300,Simulated transaction
+218,2024-04-05,Shopping,Daiso,25100,Simulated transaction
+219,2024-04-05,Other,Convenience Store,15200,Simulated transaction
+220,2024-04-05,Food,CU,13900,Simulated transaction
+221,2024-04-06,Food,CU,5900,Simulated transaction
+222,2024-04-06,Transport,Subway,2900,Simulated transaction
+223,2024-04-06,Food,Cafe,4100,Simulated transaction
+224,2024-04-06,Food,Cafe,11200,Simulated transaction
+225,2024-04-07,Food,Restaurant,11000,Simulated transaction
+226,2024-04-07,Entertainment,Netflix,12900,Simulated transaction
+227,2024-04-07,Transport,Bus,2000,Simulated transaction
+228,2024-04-07,Other,Pharmacy,7700,Simulated transaction
+229,2024-04-07,Food,CU,7000,Simulated transaction
+230,2024-04-08,Food,CU,7000,Simulated transaction
+231,2024-04-10,Shopping,Shopping Mall,57400,Simulated transaction
+232,2024-04-10,Food,CU,10700,Simulated transaction
+233,2024-04-10,Transport,Taxi,4500,Simulated transaction
+234,2024-04-12,Education,Bookstore,28300,Simulated transaction
+235,2024-04-13,Shopping,Shopping Mall,21100,Simulated transaction
+236,2024-04-14,Transport,Taxi,3300,Simulated transaction
+237,2024-04-14,Entertainment,Cinema,6000,Simulated transaction
+238,2024-04-14,Food,Restaurant,19400,Simulated transaction
+239,2024-04-15,Food,Cafe,11200,Simulated transaction
+240,2024-04-15,Transport,Subway,4800,Simulated transaction
+241,2024-04-15,Shopping,Daiso,13400,Simulated transaction
+242,2024-04-16,Food,Restaurant,11700,Simulated transaction
+243,2024-04-16,Transport,Bus,1900,Simulated transaction
+244,2024-04-16,Food,Cafe,18800,Simulated transaction
+245,2024-04-16,Transport,Bus,3200,Simulated transaction
+246,2024-04-17,Transport,Subway,1900,Simulated transaction
+247,2024-04-17,Food,Cafe,14900,Simulated transaction
+248,2024-04-17,Shopping,Daiso,35700,Simulated transaction
+249,2024-04-17,Food,CU,15900,Simulated transaction
+250,2024-04-18,Food,Restaurant,11600,Simulated transaction
+251,2024-04-18,Transport,Bus,3600,Simulated transaction
+252,2024-04-18,Shopping,Daiso,36900,Simulated transaction
+253,2024-04-19,Entertainment,Game Center,5300,Simulated transaction
+254,2024-04-19,Shopping,Daiso,32800,Simulated transaction
+255,2024-04-19,Food,Restaurant,17100,Simulated transaction
+256,2024-04-20,Transport,Taxi,4600,Simulated transaction
+257,2024-04-21,Transport,Bus,3200,Simulated transaction
+258,2024-04-21,Shopping,Daiso,53800,Simulated transaction
+259,2024-04-21,Food,Cafe,12800,Simulated transaction
+260,2024-04-21,Transport,Subway,4400,Simulated transaction
+261,2024-04-22,Transport,Taxi,2400,Simulated transaction
+262,2024-04-22,Food,CU,18200,Simulated transaction
+263,2024-04-22,Food,Cafe,19800,Simulated transaction
+264,2024-04-23,Food,CU,15600,Simulated transaction
+265,2024-04-23,Other,Pharmacy,15800,Simulated transaction
+266,2024-04-23,Other,Convenience Store,16100,Simulated transaction
+267,2024-04-24,Shopping,Daiso,57600,Simulated transaction
+268,2024-04-24,Food,Cafe,6700,Simulated transaction
+269,2024-04-25,Food,Cafe,16900,Simulated transaction
+270,2024-04-25,Transport,Bus,1800,Simulated transaction
+271,2024-04-25,Food,Restaurant,12200,Simulated transaction
+272,2024-04-26,Entertainment,Netflix,19500,Simulated transaction
+273,2024-04-26,Shopping,Daiso,66600,Simulated transaction
+274,2024-04-26,Food,CU,10600,Simulated transaction
+275,2024-04-26,Transport,Taxi,4700,Simulated transaction
+276,2024-04-27,Food,Restaurant,7900,Simulated transaction
+277,2024-04-27,Other,Pharmacy,12500,Simulated transaction
+278,2024-04-27,Food,Restaurant,3800,Simulated transaction
+279,2024-04-27,Food,Restaurant,13300,Simulated transaction
+280,2024-04-27,Food,Cafe,21000,Simulated transaction
+281,2024-04-28,Shopping,Coupang,18600,Simulated transaction
+282,2024-04-28,Shopping,Shopping Mall,41800,Simulated transaction
+283,2024-04-30,Food,Restaurant,3000,Simulated transaction
+284,2024-04-30,Transport,Subway,2400,Simulated transaction
+285,2024-04-30,Food,Restaurant,12100,Simulated transaction
+286,2024-05-01,Transport,Subway,6600,Simulated transaction
+287,2024-05-01,Food,Restaurant,26300,Simulated transaction
+288,2024-05-01,Rent,Apartment,313800,Simulated monthly rent
+289,2024-05-01,Transport,Subway,6600,Simulated transaction
+290,2024-05-03,Food,Cafe,13900,Simulated transaction
+291,2024-05-03,Other,Pharmacy,18100,Simulated transaction
+292,2024-05-03,Other,Pharmacy,18500,Simulated transaction
+293,2024-05-03,Food,Restaurant,4400,Simulated transaction
+294,2024-05-04,Food,CU,14100,Simulated transaction
+295,2024-05-05,Food,CU,12300,Simulated transaction
+296,2024-05-05,Shopping,Shopping Mall,32000,Simulated transaction
+297,2024-05-05,Food,CU,25700,Simulated transaction
+298,2024-05-06,Education,Bookstore,22600,Simulated transaction
+299,2024-05-06,Shopping,Daiso,72900,Simulated transaction
+300,2024-05-06,Transport,Bus,6200,Simulated transaction
+301,2024-05-07,Transport,Subway,4300,Simulated transaction
+302,2024-05-07,Transport,Bus,2400,Simulated transaction
+303,2024-05-08,Other,Convenience Store,17800,Simulated transaction
+304,2024-05-08,Transport,Subway,4400,Simulated transaction
+305,2024-05-08,Food,Restaurant,21100,Simulated transaction
+306,2024-05-10,Food,Restaurant,24400,Simulated transaction
+307,2024-05-11,Other,Convenience Store,12300,Simulated transaction
+308,2024-05-11,Food,Cafe,5200,Simulated transaction
+309,2024-05-11,Other,Convenience Store,3000,Simulated transaction
+310,2024-05-12,Transport,Taxi,4000,Simulated transaction
+311,2024-05-12,Transport,Taxi,2900,Simulated transaction
+312,2024-05-12,Transport,Subway,3800,Simulated transaction
+313,2024-05-12,Transport,Subway,3700,Simulated transaction
+314,2024-05-12,Transport,Taxi,2000,Simulated transaction
+315,2024-05-13,Transport,Bus,4400,Simulated transaction
+316,2024-05-13,Transport,Bus,5000,Simulated transaction
+317,2024-05-14,Transport,Bus,3500,Simulated transaction
+318,2024-05-14,Food,Cafe,16800,Simulated transaction
+319,2024-05-15,Shopping,Daiso,29700,Simulated transaction
+320,2024-05-15,Food,Restaurant,14200,Simulated transaction
+321,2024-05-15,Transport,Subway,2700,Simulated transaction
+322,2024-05-15,Shopping,Coupang,26200,Simulated transaction
+323,2024-05-16,Entertainment,Game Center,30300,Simulated transaction
+324,2024-05-17,Other,Convenience Store,5500,Simulated transaction
+325,2024-05-17,Transport,Bus,4100,Simulated transaction
+326,2024-05-17,Shopping,Daiso,59600,Simulated transaction
+327,2024-05-18,Food,Cafe,15400,Simulated transaction
+328,2024-05-18,Transport,Taxi,5100,Simulated transaction
+329,2024-05-18,Food,CU,20600,Simulated transaction
+330,2024-05-19,Food,CU,26600,Simulated transaction
+331,2024-05-19,Entertainment,Game Center,16700,Simulated transaction
+332,2024-05-19,Transport,Bus,3000,Simulated transaction
+333,2024-05-19,Food,CU,14500,Simulated transaction
+334,2024-05-19,Other,Pharmacy,5800,Simulated transaction
+335,2024-05-20,Education,Bookstore,34100,Simulated transaction
+336,2024-05-21,Education,Bookstore,41500,Simulated transaction
+337,2024-05-21,Food,Cafe,23100,Simulated transaction
+338,2024-05-21,Shopping,Shopping Mall,28200,Simulated transaction
+339,2024-05-22,Shopping,Coupang,58700,Simulated transaction
+340,2024-05-22,Food,Cafe,16800,Simulated transaction
+341,2024-05-22,Shopping,Daiso,10400,Simulated transaction
+342,2024-05-22,Transport,Bus,5700,Simulated transaction
+343,2024-05-23,Education,Stationery Store,10000,Simulated transaction
+344,2024-05-23,Food,CU,7800,Simulated transaction
+345,2024-05-23,Other,Convenience Store,5600,Simulated transaction
+346,2024-05-23,Transport,Taxi,1900,Simulated transaction
+347,2024-05-25,Food,CU,24000,Simulated transaction
+348,2024-05-25,Food,Cafe,10900,Simulated transaction
+349,2024-05-25,Transport,Bus,4700,Simulated transaction
+350,2024-05-26,Transport,Taxi,1700,Simulated transaction
+351,2024-05-26,Food,CU,8100,Simulated transaction
+352,2024-05-27,Food,CU,13100,Simulated transaction
+353,2024-05-27,Food,CU,24900,Simulated transaction
+354,2024-05-27,Food,CU,7400,Simulated transaction
+355,2024-05-27,Transport,Bus,2900,Simulated transaction
+356,2024-05-29,Transport,Taxi,2700,Simulated transaction
+357,2024-05-31,Shopping,Daiso,80800,Simulated transaction
+358,2024-05-31,Transport,Subway,6300,Simulated transaction
+359,2024-05-31,Food,Cafe,4900,Simulated transaction
+360,2024-06-01,Rent,Apartment,324400,Simulated monthly rent
+361,2024-06-01,Food,Cafe,4400,Simulated transaction
+362,2024-06-01,Food,Restaurant,17600,Simulated transaction
+363,2024-06-01,Shopping,Coupang,75400,Simulated transaction
+364,2024-06-01,Transport,Subway,2300,Simulated transaction
+365,2024-06-01,Education,Stationery Store,48800,Simulated transaction
+366,2024-06-02,Food,Restaurant,25500,Simulated transaction
+367,2024-06-02,Transport,Taxi,4500,Simulated transaction
+368,2024-06-03,Transport,Bus,3500,Simulated transaction
+369,2024-06-03,Other,Convenience Store,18400,Simulated transaction
+370,2024-06-03,Shopping,Daiso,19600,Simulated transaction
+371,2024-06-04,Shopping,Coupang,64500,Simulated transaction
+372,2024-06-04,Food,Restaurant,17500,Simulated transaction
+373,2024-06-04,Shopping,Coupang,50000,Simulated transaction
+374,2024-06-05,Food,Restaurant,16600,Simulated transaction
+375,2024-06-05,Other,Convenience Store,4600,Simulated transaction
+376,2024-06-05,Food,CU,6600,Simulated transaction
+377,2024-06-06,Food,Cafe,16600,Simulated transaction
+378,2024-06-06,Entertainment,Game Center,7600,Simulated transaction
+379,2024-06-06,Transport,Taxi,4600,Simulated transaction
+380,2024-06-08,Food,Cafe,10900,Simulated transaction
+381,2024-06-08,Other,Convenience Store,14700,Simulated transaction
+382,2024-06-08,Entertainment,Game Center,7300,Simulated transaction
+383,2024-06-08,Food,Cafe,18300,Simulated transaction
+384,2024-06-09,Transport,Bus,2600,Simulated transaction
+385,2024-06-09,Food,Cafe,16400,Simulated transaction
+386,2024-06-11,Transport,Subway,1900,Simulated transaction
+387,2024-06-11,Transport,Taxi,4000,Simulated transaction
+388,2024-06-13,Food,Restaurant,15400,Simulated transaction
+389,2024-06-14,Food,CU,23500,Simulated transaction
+390,2024-06-14,Transport,Bus,2900,Simulated transaction
+391,2024-06-15,Food,Cafe,10900,Simulated transaction
+392,2024-06-16,Education,Bookstore,16700,Simulated transaction
+393,2024-06-16,Transport,Taxi,2400,Simulated transaction
+394,2024-06-16,Shopping,Daiso,27900,Simulated transaction
+395,2024-06-16,Food,Cafe,14800,Simulated transaction
+396,2024-06-17,Food,CU,13000,Simulated transaction
+397,2024-06-17,Shopping,Daiso,74700,Simulated transaction
+398,2024-06-17,Transport,Subway,4100,Simulated transaction
+399,2024-06-17,Food,Cafe,7300,Simulated transaction
+400,2024-06-18,Shopping,Daiso,74900,Simulated transaction
+401,2024-06-18,Shopping,Daiso,11900,Simulated transaction
+402,2024-06-19,Food,Cafe,5200,Simulated transaction
+403,2024-06-21,Food,CU,8200,Simulated transaction
+404,2024-06-22,Shopping,Daiso,30500,Simulated transaction
+405,2024-06-22,Food,Cafe,11500,Simulated transaction
+406,2024-06-22,Food,CU,3500,Simulated transaction
+407,2024-06-23,Transport,Taxi,4800,Simulated transaction
+408,2024-06-23,Food,Cafe,4800,Simulated transaction
+409,2024-06-23,Shopping,Daiso,16500,Simulated transaction
+410,2024-06-23,Entertainment,Game Center,20800,Simulated transaction
+411,2024-06-23,Transport,Taxi,5400,Simulated transaction
+412,2024-06-24,Food,CU,14800,Simulated transaction
+413,2024-06-24,Food,Cafe,19700,Simulated transaction
+414,2024-06-25,Food,CU,11900,Simulated transaction
+415,2024-06-25,Shopping,Daiso,80200,Simulated transaction
+416,2024-06-27,Food,CU,6000,Simulated transaction
+417,2024-06-27,Entertainment,Game Center,17500,Simulated transaction
+418,2024-06-27,Shopping,Coupang,81100,Simulated transaction
+419,2024-06-28,Food,Cafe,8700,Simulated transaction
+420,2024-06-28,Food,CU,12400,Simulated transaction
+421,2024-06-28,Transport,Taxi,2900,Simulated transaction
+422,2024-06-28,Food,Restaurant,15800,Simulated transaction
+423,2024-06-29,Food,Cafe,20900,Simulated transaction
+424,2024-06-30,Transport,Taxi,5600,Simulated transaction
+425,2024-06-30,Transport,Taxi,4500,Simulated transaction
+426,2024-06-30,Entertainment,Game Center,16700,Simulated transaction
+427,2024-06-30,Food,CU,20000,Simulated transaction
+428,2024-07-01,Rent,Apartment,295200,Simulated monthly rent
+429,2024-07-01,Transport,Taxi,2300,Simulated transaction
+430,2024-07-01,Food,CU,15800,Simulated transaction
+431,2024-07-02,Shopping,Coupang,63800,Simulated transaction
+432,2024-07-02,Entertainment,Cinema,31200,Simulated transaction
+433,2024-07-02,Entertainment,Cinema,30100,Simulated transaction
+434,2024-07-03,Transport,Taxi,3300,Simulated transaction
+435,2024-07-03,Education,Bookstore,31200,Simulated transaction
+436,2024-07-03,Shopping,Daiso,92900,Simulated transaction
+437,2024-07-03,Other,Pharmacy,20000,Simulated transaction
+438,2024-07-05,Food,Restaurant,6900,Simulated transaction
+439,2024-07-05,Shopping,Coupang,12100,Simulated transaction
+440,2024-07-05,Food,Restaurant,20800,Simulated transaction
+441,2024-07-06,Food,CU,25500,Simulated transaction
+442,2024-07-06,Shopping,Coupang,63000,Simulated transaction
+443,2024-07-06,Food,Restaurant,18800,Simulated transaction
+444,2024-07-06,Shopping,Daiso,14200,Simulated transaction
+445,2024-07-06,Transport,Taxi,5100,Simulated transaction
+446,2024-07-07,Education,Stationery Store,57400,Simulated transaction
+447,2024-07-07,Food,Cafe,9100,Simulated transaction
+448,2024-07-07,Food,Cafe,29300,Simulated transaction
+449,2024-07-07,Other,Pharmacy,15500,Simulated transaction
+450,2024-07-08,Food,Cafe,6900,Simulated transaction
+451,2024-07-08,Food,Restaurant,28800,Simulated transaction
+452,2024-07-08,Transport,Bus,7000,Simulated transaction
+453,2024-07-10,Shopping,Coupang,62800,Simulated transaction
+454,2024-07-10,Food,CU,17000,Simulated transaction
+455,2024-07-10,Other,Convenience Store,9900,Simulated transaction
+456,2024-07-11,Other,Pharmacy,5400,Simulated transaction
+457,2024-07-12,Entertainment,Cinema,25900,Simulated transaction
+458,2024-07-12,Transport,Taxi,7000,Simulated transaction
+459,2024-07-13,Transport,Taxi,3100,Simulated transaction
+460,2024-07-14,Entertainment,Game Center,12500,Simulated transaction
+461,2024-07-14,Other,Convenience Store,20000,Simulated transaction
+462,2024-07-14,Food,Cafe,12900,Simulated transaction
+463,2024-07-14,Food,CU,10700,Simulated transaction
+464,2024-07-14,Transport,Bus,5800,Simulated transaction
+465,2024-07-15,Shopping,Daiso,79500,Simulated transaction
+466,2024-07-16,Food,Cafe,20900,Simulated transaction
+467,2024-07-17,Transport,Subway,6700,Simulated transaction
+468,2024-07-17,Shopping,Coupang,37300,Simulated transaction
+469,2024-07-17,Entertainment,Cinema,15800,Simulated transaction
+470,2024-07-19,Transport,Taxi,3000,Simulated transaction
+471,2024-07-19,Entertainment,Game Center,10000,Simulated transaction
+472,2024-07-19,Food,CU,14300,Simulated transaction
+473,2024-07-20,Food,Cafe,18200,Simulated transaction
+474,2024-07-20,Education,Bookstore,38500,Simulated transaction
+475,2024-07-20,Education,Bookstore,40300,Simulated transaction
+476,2024-07-20,Food,CU,21300,Simulated transaction
+477,2024-07-21,Food,CU,18300,Simulated transaction
+478,2024-07-21,Food,Restaurant,7500,Simulated transaction
+479,2024-07-22,Transport,Bus,2200,Simulated transaction
+480,2024-07-22,Food,Restaurant,9000,Simulated transaction
+481,2024-07-23,Shopping,Coupang,18400,Simulated transaction
+482,2024-07-23,Food,CU,9400,Simulated transaction
+483,2024-07-23,Shopping,Shopping Mall,88700,Simulated transaction
+484,2024-07-24,Food,Restaurant,12900,Simulated transaction
+485,2024-07-24,Food,CU,12900,Simulated transaction
+486,2024-07-24,Shopping,Shopping Mall,77600,Simulated transaction
+487,2024-07-27,Food,Cafe,19900,Simulated transaction
+488,2024-07-27,Food,CU,27700,Simulated transaction
+489,2024-07-27,Transport,Taxi,3200,Simulated transaction
+490,2024-07-27,Transport,Bus,6800,Simulated transaction
+491,2024-07-28,Transport,Bus,6900,Simulated transaction
+492,2024-07-28,Other,Pharmacy,23000,Simulated transaction
+493,2024-07-29,Shopping,Shopping Mall,92900,Simulated transaction
+494,2024-07-29,Food,Restaurant,5300,Simulated transaction
+495,2024-07-29,Transport,Subway,4300,Simulated transaction
+496,2024-07-29,Transport,Subway,2500,Simulated transaction
+497,2024-07-30,Food,Cafe,28200,Simulated transaction
+498,2024-07-30,Food,Cafe,16600,Simulated transaction
+499,2024-07-31,Food,Cafe,16900,Simulated transaction
+500,2024-08-01,Entertainment,Game Center,16000,Simulated transaction
+501,2024-08-01,Rent,Apartment,333300,Simulated monthly rent
+502,2024-08-02,Transport,Bus,1600,Simulated transaction
+503,2024-08-02,Transport,Subway,1400,Simulated transaction
+504,2024-08-02,Food,CU,7600,Simulated transaction
+505,2024-08-03,Food,Restaurant,15800,Simulated transaction
+506,2024-08-04,Other,Convenience Store,8200,Simulated transaction
+507,2024-08-04,Food,Cafe,7300,Simulated transaction
+508,2024-08-04,Food,CU,19400,Simulated transaction
+509,2024-08-04,Food,CU,11900,Simulated transaction
+510,2024-08-05,Food,CU,15300,Simulated transaction
+511,2024-08-05,Transport,Subway,4600,Simulated transaction
+512,2024-08-05,Education,Stationery Store,24100,Simulated transaction
+513,2024-08-06,Entertainment,Game Center,15000,Simulated transaction
+514,2024-08-06,Food,Cafe,7100,Simulated transaction
+515,2024-08-07,Food,CU,4500,Simulated transaction
+516,2024-08-07,Food,Restaurant,10300,Simulated transaction
+517,2024-08-07,Shopping,Shopping Mall,48300,Simulated transaction
+518,2024-08-07,Food,Restaurant,11500,Simulated transaction
+519,2024-08-08,Food,Restaurant,18400,Simulated transaction
+520,2024-08-08,Other,Convenience Store,3100,Simulated transaction
+521,2024-08-08,Food,Cafe,12900,Simulated transaction
+522,2024-08-09,Shopping,Shopping Mall,20600,Simulated transaction
+523,2024-08-09,Other,Pharmacy,13000,Simulated transaction
+524,2024-08-10,Food,CU,19200,Simulated transaction
+525,2024-08-11,Transport,Taxi,4100,Simulated transaction
+526,2024-08-11,Other,Convenience Store,13100,Simulated transaction
+527,2024-08-11,Food,Cafe,3200,Simulated transaction
+528,2024-08-13,Food,Restaurant,12700,Simulated transaction
+529,2024-08-13,Food,Restaurant,8900,Simulated transaction
+530,2024-08-13,Other,Pharmacy,6400,Simulated transaction
+531,2024-08-13,Shopping,Daiso,62400,Simulated transaction
+532,2024-08-15,Transport,Taxi,4100,Simulated transaction
+533,2024-08-15,Food,Cafe,9800,Simulated transaction
+534,2024-08-16,Food,CU,4300,Simulated transaction
+535,2024-08-16,Shopping,Shopping Mall,50300,Simulated transaction
+536,2024-08-16,Other,Convenience Store,10600,Simulated transaction
+537,2024-08-17,Shopping,Daiso,35200,Simulated transaction
+538,2024-08-18,Transport,Taxi,2600,Simulated transaction
+539,2024-08-18,Transport,Taxi,2300,Simulated transaction
+540,2024-08-20,Transport,Bus,4400,Simulated transaction
+541,2024-08-22,Transport,Subway,4200,Simulated transaction
+542,2024-08-22,Entertainment,Game Center,7300,Simulated transaction
+543,2024-08-23,Education,Bookstore,20100,Simulated transaction
+544,2024-08-23,Food,Cafe,14800,Simulated transaction
+545,2024-08-23,Shopping,Daiso,11600,Simulated transaction
+546,2024-08-23,Food,Restaurant,19100,Simulated transaction
+547,2024-08-24,Shopping,Shopping Mall,57800,Simulated transaction
+548,2024-08-25,Food,Cafe,19000,Simulated transaction
+549,2024-08-25,Transport,Bus,4000,Simulated transaction
+550,2024-08-25,Shopping,Coupang,16900,Simulated transaction
+551,2024-08-26,Entertainment,Netflix,9100,Simulated transaction
+552,2024-08-26,Food,Cafe,9800,Simulated transaction
+553,2024-08-26,Food,Cafe,8200,Simulated transaction
+554,2024-08-26,Food,CU,6600,Simulated transaction
+555,2024-08-27,Food,Cafe,10300,Simulated transaction
+556,2024-08-27,Transport,Bus,4500,Simulated transaction
+557,2024-08-27,Transport,Taxi,2200,Simulated transaction
+558,2024-08-27,Food,Cafe,18100,Simulated transaction
+559,2024-08-28,Entertainment,Game Center,5000,Simulated transaction
+560,2024-08-28,Entertainment,Cinema,6100,Simulated transaction
+561,2024-08-30,Food,CU,17300,Simulated transaction
+562,2024-08-30,Shopping,Shopping Mall,7100,Simulated transaction
+563,2024-08-30,Shopping,Shopping Mall,60700,Simulated transaction
+564,2024-08-30,Food,Restaurant,14900,Simulated transaction
+565,2024-08-31,Food,CU,3900,Simulated transaction
+566,2024-08-31,Entertainment,Game Center,14500,Simulated transaction
+567,2024-09-01,Rent,Apartment,266100,Simulated monthly rent
+568,2024-09-01,Shopping,Daiso,30500,Simulated transaction
+569,2024-09-01,Food,CU,12700,Simulated transaction
+570,2024-09-01,Entertainment,Netflix,27900,Simulated transaction
+571,2024-09-01,Other,Convenience Store,14500,Simulated transaction
+572,2024-09-02,Transport,Taxi,2300,Simulated transaction
+573,2024-09-03,Food,CU,11300,Simulated transaction
+574,2024-09-03,Shopping,Coupang,17000,Simulated transaction
+575,2024-09-05,Other,Convenience Store,9700,Simulated transaction
+576,2024-09-05,Other,Pharmacy,12200,Simulated transaction
+577,2024-09-06,Food,Restaurant,18800,Simulated transaction
+578,2024-09-06,Shopping,Daiso,67500,Simulated transaction
+579,2024-09-06,Shopping,Shopping Mall,63600,Simulated transaction
+580,2024-09-06,Transport,Bus,2700,Simulated transaction
+581,2024-09-07,Other,Pharmacy,13000,Simulated transaction
+582,2024-09-07,Food,Restaurant,18500,Simulated transaction
+583,2024-09-07,Transport,Taxi,5100,Simulated transaction
+584,2024-09-07,Food,CU,6300,Simulated transaction
+585,2024-09-08,Food,Restaurant,14400,Simulated transaction
+586,2024-09-08,Transport,Subway,1800,Simulated transaction
+587,2024-09-08,Shopping,Shopping Mall,75600,Simulated transaction
+588,2024-09-08,Food,Cafe,12000,Simulated transaction
+589,2024-09-10,Entertainment,Game Center,26200,Simulated transaction
+590,2024-09-10,Transport,Bus,2200,Simulated transaction
+591,2024-09-10,Shopping,Shopping Mall,40000,Simulated transaction
+592,2024-09-11,Food,Restaurant,20400,Simulated transaction
+593,2024-09-11,Other,Pharmacy,8200,Simulated transaction
+594,2024-09-11,Transport,Subway,5400,Simulated transaction
+595,2024-09-14,Food,Restaurant,17800,Simulated transaction
+596,2024-09-15,Shopping,Shopping Mall,69700,Simulated transaction
+597,2024-09-15,Food,Cafe,12900,Simulated transaction
+598,2024-09-15,Food,Cafe,12300,Simulated transaction
+599,2024-09-15,Transport,Taxi,5500,Simulated transaction
+600,2024-09-15,Shopping,Shopping Mall,75700,Simulated transaction
+601,2024-09-16,Food,CU,16000,Simulated transaction
+602,2024-09-16,Shopping,Coupang,51200,Simulated transaction
+603,2024-09-17,Transport,Bus,5600,Simulated transaction
+604,2024-09-17,Other,Pharmacy,3500,Simulated transaction
+605,2024-09-17,Food,Cafe,22700,Simulated transaction
+606,2024-09-17,Food,Restaurant,11200,Simulated transaction
+607,2024-09-18,Transport,Subway,2600,Simulated transaction
+608,2024-09-18,Entertainment,Cinema,5800,Simulated transaction
+609,2024-09-18,Transport,Taxi,2300,Simulated transaction
+610,2024-09-18,Food,Restaurant,12800,Simulated transaction
+611,2024-09-19,Food,Cafe,9300,Simulated transaction
+612,2024-09-19,Shopping,Shopping Mall,64200,Simulated transaction
+613,2024-09-19,Entertainment,Game Center,27700,Simulated transaction
+614,2024-09-21,Shopping,Shopping Mall,45700,Simulated transaction
+615,2024-09-21,Other,Convenience Store,18500,Simulated transaction
+616,2024-09-22,Education,Stationery Store,39200,Simulated transaction
+617,2024-09-22,Entertainment,Netflix,24000,Simulated transaction
+618,2024-09-22,Food,CU,17400,Simulated transaction
+619,2024-09-22,Food,Cafe,23100,Simulated transaction
+620,2024-09-23,Food,CU,11700,Simulated transaction
+621,2024-09-23,Transport,Bus,3800,Simulated transaction
+622,2024-09-23,Transport,Taxi,3100,Simulated transaction
+623,2024-09-24,Food,Restaurant,20500,Simulated transaction
+624,2024-09-24,Other,Convenience Store,11000,Simulated transaction
+625,2024-09-24,Food,Cafe,20000,Simulated transaction
+626,2024-09-25,Other,Pharmacy,11100,Simulated transaction
+627,2024-09-25,Education,Stationery Store,26500,Simulated transaction
+628,2024-09-25,Food,Cafe,5400,Simulated transaction
+629,2024-09-26,Education,Stationery Store,35000,Simulated transaction
+630,2024-09-26,Food,Cafe,11400,Simulated transaction
+631,2024-09-27,Food,CU,4500,Simulated transaction
+632,2024-09-27,Food,Cafe,19600,Simulated transaction
+633,2024-09-27,Transport,Bus,2300,Simulated transaction
+634,2024-09-27,Transport,Taxi,3300,Simulated transaction
+635,2024-09-28,Shopping,Shopping Mall,64300,Simulated transaction
+636,2024-09-29,Transport,Bus,1500,Simulated transaction
+637,2024-09-30,Other,Pharmacy,14700,Simulated transaction
+638,2024-09-30,Transport,Subway,5200,Simulated transaction
+639,2024-09-30,Transport,Subway,4000,Simulated transaction
+640,2024-09-30,Food,CU,5700,Simulated transaction
+641,2024-10-01,Rent,Apartment,316700,Simulated monthly rent
+642,2024-10-01,Food,Cafe,3200,Simulated transaction
+643,2024-10-01,Education,Bookstore,24800,Simulated transaction
+644,2024-10-01,Education,Bookstore,5600,Simulated transaction
+645,2024-10-01,Other,Convenience Store,13900,Simulated transaction
+646,2024-10-02,Other,Convenience Store,2500,Simulated transaction
+647,2024-10-04,Transport,Bus,3200,Simulated transaction
+648,2024-10-04,Food,Cafe,15900,Simulated transaction
+649,2024-10-05,Shopping,Coupang,54400,Simulated transaction
+650,2024-10-05,Shopping,Coupang,15100,Simulated transaction
+651,2024-10-05,Food,Cafe,13800,Simulated transaction
+652,2024-10-05,Transport,Taxi,2300,Simulated transaction
+653,2024-10-05,Food,Restaurant,9700,Simulated transaction
+654,2024-10-06,Transport,Bus,2200,Simulated transaction
+655,2024-10-06,Transport,Taxi,3700,Simulated transaction
+656,2024-10-06,Entertainment,Game Center,12000,Simulated transaction
+657,2024-10-06,Food,Cafe,4700,Simulated transaction
+658,2024-10-06,Food,CU,14300,Simulated transaction
+659,2024-10-07,Food,Restaurant,9000,Simulated transaction
+660,2024-10-07,Other,Pharmacy,8100,Simulated transaction
+661,2024-10-08,Food,Cafe,16700,Simulated transaction
+662,2024-10-08,Food,Cafe,11300,Simulated transaction
+663,2024-10-09,Food,CU,14000,Simulated transaction
+664,2024-10-10,Food,Cafe,14900,Simulated transaction
+665,2024-10-10,Education,Stationery Store,9700,Simulated transaction
+666,2024-10-11,Food,CU,7800,Simulated transaction
+667,2024-10-11,Other,Convenience Store,5400,Simulated transaction
+668,2024-10-12,Transport,Taxi,3500,Simulated transaction
+669,2024-10-12,Shopping,Shopping Mall,51000,Simulated transaction
+670,2024-10-12,Transport,Taxi,2500,Simulated transaction
+671,2024-10-12,Transport,Taxi,1700,Simulated transaction
+672,2024-10-13,Food,Cafe,13400,Simulated transaction
+673,2024-10-13,Food,Cafe,6100,Simulated transaction
+674,2024-10-13,Shopping,Shopping Mall,40100,Simulated transaction
+675,2024-10-13,Food,Cafe,5100,Simulated transaction
+676,2024-10-13,Food,Cafe,15000,Simulated transaction
+677,2024-10-15,Transport,Subway,1700,Simulated transaction
+678,2024-10-16,Shopping,Coupang,49300,Simulated transaction
+679,2024-10-16,Food,Restaurant,13700,Simulated transaction
+680,2024-10-16,Transport,Taxi,4000,Simulated transaction
+681,2024-10-16,Transport,Subway,1300,Simulated transaction
+682,2024-10-17,Transport,Bus,3800,Simulated transaction
+683,2024-10-17,Food,CU,7800,Simulated transaction
+684,2024-10-17,Food,CU,15900,Simulated transaction
+685,2024-10-19,Other,Convenience Store,2300,Simulated transaction
+686,2024-10-20,Shopping,Coupang,46000,Simulated transaction
+687,2024-10-20,Food,Restaurant,13500,Simulated transaction
+688,2024-10-20,Entertainment,Netflix,13200,Simulated transaction
+689,2024-10-22,Food,Restaurant,5300,Simulated transaction
+690,2024-10-22,Food,Cafe,12100,Simulated transaction
+691,2024-10-22,Shopping,Shopping Mall,26200,Simulated transaction
+692,2024-10-22,Entertainment,Cinema,11300,Simulated transaction
+693,2024-10-23,Transport,Taxi,3800,Simulated transaction
+694,2024-10-23,Shopping,Coupang,28600,Simulated transaction
+695,2024-10-23,Shopping,Coupang,31500,Simulated transaction
+696,2024-10-24,Other,Pharmacy,2300,Simulated transaction
+697,2024-10-25,Food,Cafe,3500,Simulated transaction
+698,2024-10-25,Food,CU,17200,Simulated transaction
+699,2024-10-25,Transport,Bus,2700,Simulated transaction
+700,2024-10-26,Transport,Subway,3900,Simulated transaction
+701,2024-10-26,Food,CU,3700,Simulated transaction
+702,2024-10-27,Shopping,Daiso,27300,Simulated transaction
+703,2024-10-27,Entertainment,Game Center,18300,Simulated transaction
+704,2024-10-28,Transport,Taxi,3200,Simulated transaction
+705,2024-10-28,Food,CU,18800,Simulated transaction
+706,2024-10-29,Food,Restaurant,9200,Simulated transaction
+707,2024-10-29,Food,Cafe,6700,Simulated transaction
+708,2024-10-29,Transport,Subway,4300,Simulated transaction
+709,2024-10-29,Food,Restaurant,18400,Simulated transaction
+710,2024-10-30,Food,Cafe,14200,Simulated transaction
+711,2024-10-30,Shopping,Daiso,41600,Simulated transaction
+712,2024-10-30,Transport,Subway,3800,Simulated transaction
+713,2024-10-31,Entertainment,Netflix,21600,Simulated transaction
+714,2024-11-01,Rent,Apartment,264700,Simulated monthly rent
+715,2024-11-01,Education,Stationery Store,27800,Simulated transaction
+716,2024-11-01,Transport,Bus,4000,Simulated transaction
+717,2024-11-01,Food,CU,11900,Simulated transaction
+718,2024-11-02,Education,Stationery Store,9500,Simulated transaction
+719,2024-11-03,Transport,Bus,1700,Simulated transaction
+720,2024-11-03,Food,Cafe,19600,Simulated transaction
+721,2024-11-03,Transport,Bus,2600,Simulated transaction
+722,2024-11-03,Entertainment,Game Center,24700,Simulated transaction
+723,2024-11-03,Transport,Bus,4700,Simulated transaction
+724,2024-11-04,Entertainment,Netflix,12800,Simulated transaction
+725,2024-11-06,Other,Pharmacy,15200,Simulated transaction
+726,2024-11-07,Transport,Taxi,2700,Simulated transaction
+727,2024-11-08,Education,Stationery Store,20200,Simulated transaction
+728,2024-11-08,Food,Cafe,20800,Simulated transaction
+729,2024-11-08,Food,Restaurant,12700,Simulated transaction
+730,2024-11-09,Education,Stationery Store,9800,Simulated transaction
+731,2024-11-09,Entertainment,Game Center,17500,Simulated transaction
+732,2024-11-09,Transport,Subway,2700,Simulated transaction
+733,2024-11-09,Food,Restaurant,3900,Simulated transaction
+734,2024-11-09,Transport,Bus,2300,Simulated transaction
+735,2024-11-10,Food,Cafe,18900,Simulated transaction
+736,2024-11-11,Shopping,Shopping Mall,42300,Simulated transaction
+737,2024-11-11,Food,Cafe,9500,Simulated transaction
+738,2024-11-11,Food,CU,11900,Simulated transaction
+739,2024-11-12,Transport,Subway,4700,Simulated transaction
+740,2024-11-12,Shopping,Shopping Mall,44000,Simulated transaction
+741,2024-11-13,Food,Cafe,16300,Simulated transaction
+742,2024-11-14,Education,Bookstore,33800,Simulated transaction
+743,2024-11-16,Other,Pharmacy,1900,Simulated transaction
+744,2024-11-17,Food,Cafe,9100,Simulated transaction
+745,2024-11-17,Food,CU,2800,Simulated transaction
+746,2024-11-17,Food,Restaurant,13100,Simulated transaction
+747,2024-11-17,Food,Cafe,21400,Simulated transaction
+748,2024-11-18,Shopping,Daiso,6200,Simulated transaction
+749,2024-11-18,Food,Cafe,10300,Simulated transaction
+750,2024-11-18,Education,Stationery Store,5200,Simulated transaction
+751,2024-11-18,Food,Cafe,14200,Simulated transaction
+752,2024-11-19,Entertainment,Game Center,16400,Simulated transaction
+753,2024-11-19,Entertainment,Cinema,7300,Simulated transaction
+754,2024-11-19,Education,Bookstore,17900,Simulated transaction
+755,2024-11-19,Food,Cafe,9700,Simulated transaction
+756,2024-11-20,Food,Restaurant,4800,Simulated transaction
+757,2024-11-20,Food,Restaurant,15500,Simulated transaction
+758,2024-11-21,Shopping,Daiso,66500,Simulated transaction
+759,2024-11-21,Food,Cafe,8900,Simulated transaction
+760,2024-11-21,Food,CU,21000,Simulated transaction
+761,2024-11-21,Other,Pharmacy,4400,Simulated transaction
+762,2024-11-22,Transport,Taxi,2000,Simulated transaction
+763,2024-11-22,Food,CU,7400,Simulated transaction
+764,2024-11-22,Food,Restaurant,20700,Simulated transaction
+765,2024-11-23,Education,Bookstore,16200,Simulated transaction
+766,2024-11-23,Education,Stationery Store,19600,Simulated transaction
+767,2024-11-23,Food,CU,10500,Simulated transaction
+768,2024-11-23,Education,Bookstore,14400,Simulated transaction
+769,2024-11-23,Education,Stationery Store,5200,Simulated transaction
+770,2024-11-24,Transport,Taxi,4100,Simulated transaction
+771,2024-11-24,Education,Stationery Store,13400,Simulated transaction
+772,2024-11-25,Shopping,Daiso,10300,Simulated transaction
+773,2024-11-25,Transport,Taxi,1800,Simulated transaction
+774,2024-11-25,Food,Restaurant,17800,Simulated transaction
+775,2024-11-25,Food,Cafe,6500,Simulated transaction
+776,2024-11-27,Food,CU,12200,Simulated transaction
+777,2024-11-27,Transport,Taxi,4100,Simulated transaction
+778,2024-11-27,Other,Convenience Store,2600,Simulated transaction
+779,2024-11-28,Transport,Subway,4700,Simulated transaction
+780,2024-11-28,Food,Cafe,13100,Simulated transaction
+781,2024-11-29,Transport,Taxi,1800,Simulated transaction
+782,2024-11-29,Food,Cafe,21200,Simulated transaction
+783,2024-11-29,Food,Cafe,10900,Simulated transaction
+784,2024-11-30,Food,Restaurant,20400,Simulated transaction
+785,2024-12-01,Food,CU,17200,Simulated transaction
+786,2024-12-01,Food,Restaurant,17600,Simulated transaction
+787,2024-12-01,Food,Restaurant,6400,Simulated transaction
+788,2024-12-01,Food,CU,6000,Simulated transaction
+789,2024-12-01,Rent,Apartment,265700,Simulated monthly rent
+790,2024-12-02,Transport,Taxi,4900,Simulated transaction
+791,2024-12-02,Food,CU,14600,Simulated transaction
+792,2024-12-02,Transport,Taxi,4200,Simulated transaction
+793,2024-12-03,Food,Restaurant,15700,Simulated transaction
+794,2024-12-03,Transport,Taxi,3500,Simulated transaction
+795,2024-12-03,Transport,Bus,4600,Simulated transaction
+796,2024-12-04,Food,Restaurant,11800,Simulated transaction
+797,2024-12-05,Food,CU,17300,Simulated transaction
+798,2024-12-05,Food,Restaurant,18900,Simulated transaction
+799,2024-12-05,Transport,Subway,3600,Simulated transaction
+800,2024-12-06,Transport,Subway,3100,Simulated transaction
+801,2024-12-07,Food,Restaurant,3200,Simulated transaction
+802,2024-12-07,Other,Convenience Store,14500,Simulated transaction
+803,2024-12-07,Entertainment,Netflix,19500,Simulated transaction
+804,2024-12-07,Food,Cafe,22500,Simulated transaction
+805,2024-12-08,Food,Cafe,9600,Simulated transaction
+806,2024-12-08,Shopping,Coupang,57400,Simulated transaction
+807,2024-12-09,Food,Cafe,23800,Simulated transaction
+808,2024-12-09,Shopping,Shopping Mall,36900,Simulated transaction
+809,2024-12-10,Food,Restaurant,15000,Simulated transaction
+810,2024-12-10,Food,Cafe,9600,Simulated transaction
+811,2024-12-11,Entertainment,Netflix,27100,Simulated transaction
+812,2024-12-11,Shopping,Daiso,14100,Simulated transaction
+813,2024-12-11,Other,Pharmacy,2900,Simulated transaction
+814,2024-12-11,Other,Convenience Store,8900,Simulated transaction
+815,2024-12-12,Food,Restaurant,11000,Simulated transaction
+816,2024-12-12,Food,CU,16900,Simulated transaction
+817,2024-12-12,Transport,Bus,5200,Simulated transaction
+818,2024-12-13,Shopping,Daiso,75200,Simulated transaction
+819,2024-12-13,Shopping,Shopping Mall,60000,Simulated transaction
+820,2024-12-13,Shopping,Daiso,75600,Simulated transaction
+821,2024-12-13,Transport,Bus,2400,Simulated transaction
+822,2024-12-14,Transport,Bus,4800,Simulated transaction
+823,2024-12-14,Transport,Subway,2900,Simulated transaction
+824,2024-12-15,Shopping,Shopping Mall,78300,Simulated transaction
+825,2024-12-15,Other,Convenience Store,5500,Simulated transaction
+826,2024-12-15,Food,Restaurant,10300,Simulated transaction
+827,2024-12-16,Transport,Bus,5200,Simulated transaction
+828,2024-12-16,Food,Restaurant,22300,Simulated transaction
+829,2024-12-16,Transport,Bus,4300,Simulated transaction
+830,2024-12-16,Other,Convenience Store,5400,Simulated transaction
+831,2024-12-17,Shopping,Coupang,20300,Simulated transaction
+832,2024-12-17,Entertainment,Game Center,9700,Simulated transaction
+833,2024-12-18,Shopping,Daiso,67600,Simulated transaction
+834,2024-12-18,Food,Restaurant,9800,Simulated transaction
+835,2024-12-20,Food,CU,6800,Simulated transaction
+836,2024-12-20,Food,Restaurant,24300,Simulated transaction
+837,2024-12-20,Transport,Subway,4100,Simulated transaction
+838,2024-12-21,Transport,Bus,3500,Simulated transaction
+839,2024-12-22,Food,Cafe,23200,Simulated transaction
+840,2024-12-22,Food,Cafe,17200,Simulated transaction
+841,2024-12-22,Transport,Subway,3400,Simulated transaction
+842,2024-12-22,Transport,Taxi,3000,Simulated transaction
+843,2024-12-22,Food,CU,13900,Simulated transaction
+844,2024-12-23,Shopping,Daiso,56100,Simulated transaction
+845,2024-12-25,Food,Cafe,5100,Simulated transaction
+846,2024-12-26,Food,Cafe,9200,Simulated transaction
+847,2024-12-26,Food,CU,18000,Simulated transaction
+848,2024-12-26,Food,Cafe,19100,Simulated transaction
+849,2024-12-26,Shopping,Shopping Mall,46200,Simulated transaction
+850,2024-12-27,Transport,Taxi,3900,Simulated transaction
+851,2024-12-27,Education,Bookstore,49200,Simulated transaction
+852,2024-12-27,Food,Restaurant,22300,Simulated transaction
+853,2024-12-27,Food,Restaurant,18100,Simulated transaction
+854,2024-12-28,Food,CU,13000,Simulated transaction
+855,2024-12-28,Food,Restaurant,7700,Simulated transaction
+856,2024-12-29,Food,Cafe,7500,Simulated transaction
+857,2024-12-29,Transport,Subway,3000,Simulated transaction
+858,2024-12-29,Shopping,Shopping Mall,27800,Simulated transaction
+859,2024-12-29,Transport,Subway,3900,Simulated transaction
+860,2024-12-29,Food,Restaurant,17800,Simulated transaction
+861,2024-12-30,Transport,Subway,5100,Simulated transaction
+862,2024-12-30,Food,Restaurant,3300,Simulated transaction
+863,2024-12-30,Shopping,Coupang,55500,Simulated transaction
+864,2024-12-30,Other,Convenience Store,15400,Simulated transaction
+865,2024-12-31,Food,CU,20700,Simulated transaction
+866,2024-12-31,Transport,Bus,3900,Simulated transaction
+867,2024-12-31,Food,Cafe,4000,Simulated transaction
+868,2025-01-01,Rent,Apartment,279500,Simulated monthly rent
+869,2025-01-01,Transport,Taxi,4200,Simulated transaction
+870,2025-01-02,Shopping,Shopping Mall,15200,Simulated transaction
+871,2025-01-02,Food,Cafe,11500,Simulated transaction
+872,2025-01-02,Shopping,Coupang,48000,Simulated transaction
+873,2025-01-02,Shopping,Daiso,14100,Simulated transaction
+874,2025-01-03,Food,CU,13500,Simulated transaction
+875,2025-01-04,Food,CU,13300,Simulated transaction
+876,2025-01-04,Entertainment,Cinema,9700,Simulated transaction
+877,2025-01-04,Food,Cafe,17000,Simulated transaction
+878,2025-01-05,Transport,Bus,1500,Simulated transaction
+879,2025-01-05,Shopping,Shopping Mall,17700,Simulated transaction
+880,2025-01-05,Entertainment,Game Center,19600,Simulated transaction
+881,2025-01-06,Food,Restaurant,17200,Simulated transaction
+882,2025-01-06,Shopping,Daiso,33100,Simulated transaction
+883,2025-01-06,Food,Restaurant,15200,Simulated transaction
+884,2025-01-06,Other,Pharmacy,4900,Simulated transaction
+885,2025-01-07,Education,Stationery Store,36600,Simulated transaction
+886,2025-01-07,Food,CU,8500,Simulated transaction
+887,2025-01-07,Food,Restaurant,8500,Simulated transaction
+888,2025-01-08,Shopping,Shopping Mall,30700,Simulated transaction
+889,2025-01-08,Transport,Subway,4000,Simulated transaction
+890,2025-01-08,Food,CU,12400,Simulated transaction
+891,2025-01-09,Transport,Subway,3400,Simulated transaction
+892,2025-01-09,Transport,Taxi,1700,Simulated transaction
+893,2025-01-09,Shopping,Daiso,36600,Simulated transaction
+894,2025-01-09,Transport,Taxi,3500,Simulated transaction
+895,2025-01-11,Food,Restaurant,7600,Simulated transaction
+896,2025-01-11,Shopping,Daiso,32200,Simulated transaction
+897,2025-01-11,Food,Cafe,5600,Simulated transaction
+898,2025-01-11,Transport,Subway,3300,Simulated transaction
+899,2025-01-11,Education,Bookstore,6100,Simulated transaction
+900,2025-01-12,Transport,Subway,1200,Simulated transaction
+901,2025-01-14,Shopping,Coupang,46600,Simulated transaction
+902,2025-01-15,Other,Pharmacy,9100,Simulated transaction
+903,2025-01-16,Entertainment,Netflix,6200,Simulated transaction
+904,2025-01-17,Education,Bookstore,6400,Simulated transaction
+905,2025-01-17,Food,Restaurant,18900,Simulated transaction
+906,2025-01-18,Transport,Taxi,2600,Simulated transaction
+907,2025-01-18,Shopping,Coupang,13300,Simulated transaction
+908,2025-01-18,Food,Restaurant,4200,Simulated transaction
+909,2025-01-18,Food,CU,15300,Simulated transaction
+910,2025-01-19,Food,Cafe,10900,Simulated transaction
+911,2025-01-19,Entertainment,Netflix,21200,Simulated transaction
+912,2025-01-19,Food,CU,8000,Simulated transaction
+913,2025-01-19,Food,Cafe,4900,Simulated transaction
+914,2025-01-21,Food,Restaurant,5700,Simulated transaction
+915,2025-01-21,Food,CU,18300,Simulated transaction
+916,2025-01-22,Food,Cafe,2500,Simulated transaction
+917,2025-01-23,Food,CU,5800,Simulated transaction
+918,2025-01-23,Transport,Taxi,2100,Simulated transaction
+919,2025-01-23,Transport,Subway,3300,Simulated transaction
+920,2025-01-23,Education,Stationery Store,14700,Simulated transaction
+921,2025-01-25,Transport,Subway,3800,Simulated transaction
+922,2025-01-25,Food,CU,8500,Simulated transaction
+923,2025-01-25,Food,CU,8500,Simulated transaction
+924,2025-01-25,Transport,Taxi,2900,Simulated transaction
+925,2025-01-25,Transport,Taxi,1300,Simulated transaction
+926,2025-01-26,Food,Cafe,15000,Simulated transaction
+927,2025-01-26,Food,Restaurant,9700,Simulated transaction
+928,2025-01-26,Transport,Bus,4200,Simulated transaction
+929,2025-01-27,Other,Convenience Store,4800,Simulated transaction
+930,2025-01-27,Food,Restaurant,18200,Simulated transaction
+931,2025-01-27,Transport,Taxi,1200,Simulated transaction
+932,2025-01-28,Entertainment,Game Center,14300,Simulated transaction
+933,2025-01-28,Food,Cafe,6600,Simulated transaction
+934,2025-01-28,Transport,Bus,1200,Simulated transaction
+935,2025-01-29,Transport,Subway,3700,Simulated transaction
+936,2025-01-29,Food,Restaurant,7700,Simulated transaction
+937,2025-01-29,Food,CU,12200,Simulated transaction
+938,2025-01-29,Shopping,Shopping Mall,53900,Simulated transaction
+939,2025-01-31,Food,CU,15100,Simulated transaction
+940,2025-01-31,Education,Bookstore,30600,Simulated transaction
+941,2025-01-31,Shopping,Coupang,31600,Simulated transaction
+942,2025-01-31,Food,Cafe,18200,Simulated transaction
+943,2025-02-01,Rent,Apartment,328100,Simulated monthly rent
+944,2025-02-01,Food,Restaurant,9200,Simulated transaction
+945,2025-02-02,Food,Restaurant,5800,Simulated transaction
+946,2025-02-03,Transport,Bus,3400,Simulated transaction
+947,2025-02-03,Transport,Taxi,2500,Simulated transaction
+948,2025-02-03,Food,Cafe,6400,Simulated transaction
+949,2025-02-05,Shopping,Daiso,62500,Simulated transaction
+950,2025-02-06,Transport,Taxi,3100,Simulated transaction
+951,2025-02-06,Food,CU,10000,Simulated transaction
+952,2025-02-06,Transport,Bus,1500,Simulated transaction
+953,2025-02-06,Food,Restaurant,10100,Simulated transaction
+954,2025-02-07,Food,Cafe,18600,Simulated transaction
+955,2025-02-07,Transport,Subway,4400,Simulated transaction
+956,2025-02-07,Shopping,Coupang,59900,Simulated transaction
+957,2025-02-07,Entertainment,Cinema,14500,Simulated transaction
+958,2025-02-08,Transport,Bus,2900,Simulated transaction
+959,2025-02-08,Food,CU,18500,Simulated transaction
+960,2025-02-09,Food,CU,9400,Simulated transaction
+961,2025-02-09,Food,Restaurant,13200,Simulated transaction
+962,2025-02-09,Education,Bookstore,6200,Simulated transaction
+963,2025-02-09,Transport,Taxi,4200,Simulated transaction
+964,2025-02-09,Food,CU,14100,Simulated transaction
+965,2025-02-10,Food,CU,18500,Simulated transaction
+966,2025-02-10,Food,Cafe,4000,Simulated transaction
+967,2025-02-11,Food,Cafe,3800,Simulated transaction
+968,2025-02-12,Food,Restaurant,10400,Simulated transaction
+969,2025-02-12,Transport,Subway,3600,Simulated transaction
+970,2025-02-12,Food,Restaurant,2800,Simulated transaction
+971,2025-02-13,Transport,Bus,4500,Simulated transaction
+972,2025-02-13,Food,Cafe,11000,Simulated transaction
+973,2025-02-14,Transport,Subway,2600,Simulated transaction
+974,2025-02-14,Transport,Taxi,3000,Simulated transaction
+975,2025-02-15,Food,Restaurant,3200,Simulated transaction
+976,2025-02-15,Food,Restaurant,20200,Simulated transaction
+977,2025-02-16,Other,Pharmacy,12200,Simulated transaction
+978,2025-02-17,Food,Cafe,9200,Simulated transaction
+979,2025-02-17,Shopping,Coupang,20100,Simulated transaction
+980,2025-02-18,Food,CU,17000,Simulated transaction
+981,2025-02-18,Shopping,Daiso,55300,Simulated transaction
+982,2025-02-20,Transport,Subway,2200,Simulated transaction
+983,2025-02-20,Food,Restaurant,11300,Simulated transaction
+984,2025-02-20,Food,CU,20300,Simulated transaction
+985,2025-02-20,Entertainment,Cinema,20700,Simulated transaction
+986,2025-02-21,Transport,Taxi,3500,Simulated transaction
+987,2025-02-21,Food,Restaurant,9000,Simulated transaction
+988,2025-02-21,Food,CU,6300,Simulated transaction
+989,2025-02-22,Food,CU,7100,Simulated transaction
+990,2025-02-22,Shopping,Daiso,49500,Simulated transaction
+991,2025-02-22,Food,Restaurant,8300,Simulated transaction
+992,2025-02-22,Shopping,Daiso,33800,Simulated transaction
+993,2025-02-22,Entertainment,Cinema,8600,Simulated transaction
+994,2025-02-23,Food,CU,12400,Simulated transaction
+995,2025-02-23,Entertainment,Game Center,21000,Simulated transaction
+996,2025-02-23,Food,Restaurant,6700,Simulated transaction
+997,2025-02-24,Other,Convenience Store,8700,Simulated transaction
+998,2025-02-24,Shopping,Shopping Mall,37500,Simulated transaction
+999,2025-02-24,Food,CU,3400,Simulated transaction
+1000,2025-02-26,Food,CU,5900,Simulated transaction
+1001,2025-02-26,Food,CU,6200,Simulated transaction
+1002,2025-02-26,Food,Restaurant,12900,Simulated transaction
+1003,2025-02-28,Transport,Bus,1400,Simulated transaction
+1004,2025-02-28,Other,Pharmacy,14000,Simulated transaction
+1005,2025-02-28,Entertainment,Cinema,13500,Simulated transaction
+1006,2025-02-28,Food,Restaurant,4000,Simulated transaction
+1007,2025-03-01,Food,CU,9800,Simulated transaction
+1008,2025-03-01,Food,Cafe,25000,Simulated transaction
+1009,2025-03-01,Food,Restaurant,8500,Simulated transaction
+1010,2025-03-01,Shopping,Daiso,65500,Simulated transaction
+1011,2025-03-01,Shopping,Shopping Mall,61000,Simulated transaction
+1012,2025-03-01,Rent,Apartment,267200,Simulated monthly rent
+1013,2025-03-02,Transport,Subway,5200,Simulated transaction
+1014,2025-03-02,Education,Stationery Store,9700,Simulated transaction
+1015,2025-03-04,Food,Restaurant,10200,Simulated transaction
+1016,2025-03-04,Transport,Taxi,3800,Simulated transaction
+1017,2025-03-05,Transport,Subway,4800,Simulated transaction
+1018,2025-03-05,Shopping,Daiso,53800,Simulated transaction
+1019,2025-03-05,Education,Stationery Store,32700,Simulated transaction
+1020,2025-03-05,Food,CU,14500,Simulated transaction
+1021,2025-03-06,Other,Pharmacy,10900,Simulated transaction
+1022,2025-03-06,Food,Cafe,11400,Simulated transaction
+1023,2025-03-06,Entertainment,Netflix,24000,Simulated transaction
+1024,2025-03-06,Food,Restaurant,5300,Simulated transaction
+1025,2025-03-07,Food,Cafe,5200,Simulated transaction
+1026,2025-03-08,Transport,Subway,4700,Simulated transaction
+1027,2025-03-08,Other,Pharmacy,8400,Simulated transaction
+1028,2025-03-09,Transport,Taxi,4800,Simulated transaction
+1029,2025-03-09,Education,Bookstore,30100,Simulated transaction
+1030,2025-03-10,Transport,Taxi,3300,Simulated transaction
+1031,2025-03-10,Entertainment,Netflix,24500,Simulated transaction
+1032,2025-03-10,Food,Restaurant,4600,Simulated transaction
+1033,2025-03-10,Food,CU,24400,Simulated transaction
+1034,2025-03-11,Food,Restaurant,3200,Simulated transaction
+1035,2025-03-12,Food,CU,14600,Simulated transaction
+1036,2025-03-12,Education,Bookstore,14600,Simulated transaction
+1037,2025-03-15,Transport,Bus,2600,Simulated transaction
+1038,2025-03-15,Entertainment,Netflix,7900,Simulated transaction
+1039,2025-03-16,Transport,Taxi,5100,Simulated transaction
+1040,2025-03-16,Transport,Subway,4300,Simulated transaction
+1041,2025-03-16,Food,CU,18600,Simulated transaction
+1042,2025-03-17,Transport,Bus,4800,Simulated transaction
+1043,2025-03-17,Food,Cafe,9400,Simulated transaction
+1044,2025-03-17,Food,Cafe,13600,Simulated transaction
+1045,2025-03-18,Food,CU,23400,Simulated transaction
+1046,2025-03-19,Food,Restaurant,24800,Simulated transaction
+1047,2025-03-19,Food,Cafe,6900,Simulated transaction
+1048,2025-03-19,Entertainment,Game Center,6500,Simulated transaction
+1049,2025-03-20,Transport,Bus,4600,Simulated transaction
+1050,2025-03-20,Food,Restaurant,9100,Simulated transaction
+1051,2025-03-20,Food,Cafe,6000,Simulated transaction
+1052,2025-03-21,Food,CU,12000,Simulated transaction
+1053,2025-03-21,Transport,Subway,3900,Simulated transaction
+1054,2025-03-21,Transport,Taxi,1600,Simulated transaction
+1055,2025-03-22,Food,Cafe,18000,Simulated transaction
+1056,2025-03-23,Education,Stationery Store,32100,Simulated transaction
+1057,2025-03-23,Food,Restaurant,6800,Simulated transaction
+1058,2025-03-24,Transport,Taxi,3600,Simulated transaction
+1059,2025-03-24,Food,CU,4400,Simulated transaction
+1060,2025-03-24,Food,Restaurant,12400,Simulated transaction
+1061,2025-03-27,Food,Restaurant,8900,Simulated transaction
+1062,2025-03-27,Transport,Taxi,2400,Simulated transaction
+1063,2025-03-28,Transport,Subway,3100,Simulated transaction
+1064,2025-03-28,Transport,Taxi,5900,Simulated transaction
+1065,2025-03-29,Education,Bookstore,9100,Simulated transaction
+1066,2025-03-29,Food,CU,9900,Simulated transaction
+1067,2025-03-29,Shopping,Shopping Mall,81500,Simulated transaction
+1068,2025-03-29,Food,Restaurant,13700,Simulated transaction
+1069,2025-03-29,Food,CU,17100,Simulated transaction
+1070,2025-03-30,Shopping,Daiso,27000,Simulated transaction
+1071,2025-03-30,Food,CU,18300,Simulated transaction
+1072,2025-03-30,Food,Cafe,25200,Simulated transaction
+1073,2025-03-30,Transport,Bus,2500,Simulated transaction
+1074,2025-03-30,Food,CU,25700,Simulated transaction
+1075,2025-03-31,Food,Restaurant,19800,Simulated transaction
+1076,2025-03-31,Other,Convenience Store,6200,Simulated transaction
+1077,2025-04-01,Rent,Apartment,300000,Simulated monthly rent
+1078,2025-04-01,Food,Cafe,16100,Simulated transaction
+1079,2025-04-01,Food,Restaurant,15400,Simulated transaction
+1080,2025-04-02,Shopping,Daiso,64000,Simulated transaction
+1081,2025-04-03,Food,Restaurant,22000,Simulated transaction
+1082,2025-04-03,Food,Cafe,25400,Simulated transaction
+1083,2025-04-03,Food,Cafe,14600,Simulated transaction
+1084,2025-04-04,Shopping,Shopping Mall,35600,Simulated transaction
+1085,2025-04-04,Transport,Subway,5900,Simulated transaction
+1086,2025-04-04,Shopping,Shopping Mall,68700,Simulated transaction
+1087,2025-04-04,Transport,Bus,5500,Simulated transaction
+1088,2025-04-05,Transport,Taxi,2800,Simulated transaction
+1089,2025-04-05,Food,Cafe,4200,Simulated transaction
+1090,2025-04-05,Shopping,Shopping Mall,81700,Simulated transaction
+1091,2025-04-06,Other,Convenience Store,7800,Simulated transaction
+1092,2025-04-07,Other,Pharmacy,6300,Simulated transaction
+1093,2025-04-09,Food,Cafe,17700,Simulated transaction
+1094,2025-04-09,Food,Cafe,8000,Simulated transaction
+1095,2025-04-09,Entertainment,Netflix,15800,Simulated transaction
+1096,2025-04-12,Transport,Subway,2500,Simulated transaction
+1097,2025-04-12,Transport,Taxi,4300,Simulated transaction
+1098,2025-04-12,Entertainment,Game Center,20500,Simulated transaction
+1099,2025-04-12,Education,Bookstore,46900,Simulated transaction
+1100,2025-04-13,Transport,Bus,3900,Simulated transaction
+1101,2025-04-13,Entertainment,Netflix,18900,Simulated transaction
+1102,2025-04-13,Food,Cafe,22800,Simulated transaction
+1103,2025-04-13,Transport,Bus,2400,Simulated transaction
+1104,2025-04-14,Food,Restaurant,22200,Simulated transaction
+1105,2025-04-14,Transport,Bus,3000,Simulated transaction
+1106,2025-04-15,Shopping,Shopping Mall,58900,Simulated transaction
+1107,2025-04-15,Food,Restaurant,11000,Simulated transaction
+1108,2025-04-17,Education,Stationery Store,6500,Simulated transaction
+1109,2025-04-17,Food,Restaurant,13500,Simulated transaction
+1110,2025-04-17,Food,Restaurant,6400,Simulated transaction
+1111,2025-04-18,Food,Cafe,17900,Simulated transaction
+1112,2025-04-19,Food,Restaurant,23300,Simulated transaction
+1113,2025-04-19,Transport,Bus,5200,Simulated transaction
+1114,2025-04-19,Food,Restaurant,19300,Simulated transaction
+1115,2025-04-20,Food,CU,5000,Simulated transaction
+1116,2025-04-20,Transport,Taxi,1800,Simulated transaction
+1117,2025-04-20,Transport,Bus,4100,Simulated transaction
+1118,2025-04-20,Transport,Subway,2700,Simulated transaction
+1119,2025-04-20,Entertainment,Cinema,22400,Simulated transaction
+1120,2025-04-21,Food,CU,15100,Simulated transaction
+1121,2025-04-22,Food,Restaurant,20000,Simulated transaction
+1122,2025-04-23,Transport,Bus,1800,Simulated transaction
+1123,2025-04-23,Food,Restaurant,23000,Simulated transaction
+1124,2025-04-23,Shopping,Daiso,79000,Simulated transaction
+1125,2025-04-24,Food,Restaurant,6100,Simulated transaction
+1126,2025-04-24,Food,Restaurant,4700,Simulated transaction
+1127,2025-04-25,Entertainment,Cinema,12500,Simulated transaction
+1128,2025-04-26,Shopping,Shopping Mall,6300,Simulated transaction
+1129,2025-04-26,Transport,Subway,5000,Simulated transaction
+1130,2025-04-27,Education,Bookstore,45400,Simulated transaction
+1131,2025-04-27,Entertainment,Cinema,13600,Simulated transaction
+1132,2025-04-27,Transport,Subway,3800,Simulated transaction
+1133,2025-04-27,Shopping,Daiso,51800,Simulated transaction
+1134,2025-04-28,Food,Restaurant,13200,Simulated transaction
+1135,2025-04-28,Transport,Taxi,4900,Simulated transaction
+1136,2025-04-28,Transport,Bus,5800,Simulated transaction
+1137,2025-04-29,Transport,Taxi,3900,Simulated transaction
+1138,2025-04-29,Food,CU,19200,Simulated transaction
+1139,2025-05-01,Rent,Apartment,284400,Simulated monthly rent
+1140,2025-05-01,Transport,Subway,3100,Simulated transaction
+1141,2025-05-01,Transport,Taxi,3400,Simulated transaction
+1142,2025-05-02,Food,CU,4200,Simulated transaction
+1143,2025-05-03,Shopping,Daiso,20100,Simulated transaction
+1144,2025-05-03,Transport,Taxi,4800,Simulated transaction
+1145,2025-05-03,Other,Convenience Store,13500,Simulated transaction
+1146,2025-05-03,Shopping,Shopping Mall,8300,Simulated transaction
+1147,2025-05-03,Transport,Taxi,2600,Simulated transaction
+1148,2025-05-04,Transport,Bus,5100,Simulated transaction
+1149,2025-05-04,Transport,Subway,3800,Simulated transaction
+1150,2025-05-04,Shopping,Coupang,67200,Simulated transaction
+1151,2025-05-05,Food,Restaurant,6200,Simulated transaction
+1152,2025-05-06,Transport,Taxi,2600,Simulated transaction
+1153,2025-05-06,Other,Convenience Store,4200,Simulated transaction
+1154,2025-05-07,Food,Cafe,11200,Simulated transaction
+1155,2025-05-08,Entertainment,Netflix,5800,Simulated transaction
+1156,2025-05-08,Transport,Subway,3900,Simulated transaction
+1157,2025-05-08,Food,Restaurant,15700,Simulated transaction
+1158,2025-05-09,Transport,Taxi,1800,Simulated transaction
+1159,2025-05-09,Shopping,Coupang,60700,Simulated transaction
+1160,2025-05-09,Food,Cafe,13300,Simulated transaction
+1161,2025-05-09,Shopping,Daiso,10400,Simulated transaction
+1162,2025-05-10,Food,CU,12200,Simulated transaction
+1163,2025-05-10,Shopping,Shopping Mall,55900,Simulated transaction
+1164,2025-05-11,Food,Cafe,7700,Simulated transaction
+1165,2025-05-11,Transport,Subway,3600,Simulated transaction
+1166,2025-05-12,Food,CU,2700,Simulated transaction
+1167,2025-05-13,Transport,Subway,1900,Simulated transaction
+1168,2025-05-13,Food,Restaurant,20400,Simulated transaction
+1169,2025-05-13,Food,CU,18800,Simulated transaction
+1170,2025-05-14,Shopping,Daiso,47500,Simulated transaction
+1171,2025-05-14,Food,Cafe,8200,Simulated transaction
+1172,2025-05-14,Transport,Bus,3600,Simulated transaction
+1173,2025-05-15,Food,Cafe,2700,Simulated transaction
+1174,2025-05-15,Transport,Bus,2900,Simulated transaction
+1175,2025-05-15,Transport,Subway,3500,Simulated transaction
+1176,2025-05-15,Food,Restaurant,16800,Simulated transaction
+1177,2025-05-16,Food,Cafe,6400,Simulated transaction
+1178,2025-05-16,Food,CU,3900,Simulated transaction
+1179,2025-05-16,Food,Restaurant,15400,Simulated transaction
+1180,2025-05-16,Transport,Taxi,5000,Simulated transaction
+1181,2025-05-17,Food,CU,6300,Simulated transaction
+1182,2025-05-17,Other,Convenience Store,11800,Simulated transaction
+1183,2025-05-17,Transport,Bus,4100,Simulated transaction
+1184,2025-05-18,Transport,Taxi,4800,Simulated transaction
+1185,2025-05-18,Food,Restaurant,20900,Simulated transaction
+1186,2025-05-20,Entertainment,Netflix,19400,Simulated transaction
+1187,2025-05-20,Transport,Taxi,1600,Simulated transaction
+1188,2025-05-20,Transport,Taxi,1400,Simulated transaction
+1189,2025-05-23,Shopping,Coupang,66000,Simulated transaction
+1190,2025-05-23,Food,Cafe,6900,Simulated transaction
+1191,2025-05-23,Food,Cafe,20300,Simulated transaction
+1192,2025-05-24,Food,Cafe,5400,Simulated transaction
+1193,2025-05-25,Food,CU,10000,Simulated transaction
+1194,2025-05-25,Food,CU,16600,Simulated transaction
+1195,2025-05-25,Shopping,Coupang,62000,Simulated transaction
+1196,2025-05-25,Food,Cafe,6400,Simulated transaction
+1197,2025-05-25,Transport,Bus,3300,Simulated transaction
+1198,2025-05-26,Food,CU,2900,Simulated transaction
+1199,2025-05-26,Other,Convenience Store,13300,Simulated transaction
+1200,2025-05-26,Food,CU,18000,Simulated transaction
+1201,2025-05-26,Shopping,Coupang,58500,Simulated transaction
+1202,2025-05-29,Education,Bookstore,30100,Simulated transaction
+1203,2025-05-29,Other,Convenience Store,9200,Simulated transaction
+1204,2025-05-29,Transport,Bus,1900,Simulated transaction
+1205,2025-05-29,Transport,Bus,2000,Simulated transaction
+1206,2025-05-30,Food,Cafe,5800,Simulated transaction
+1207,2025-05-30,Food,CU,3700,Simulated transaction
+1208,2025-05-30,Entertainment,Netflix,23400,Simulated transaction
+1209,2025-05-31,Entertainment,Cinema,4600,Simulated transaction
+1210,2025-06-01,Rent,Apartment,337200,Simulated monthly rent
+1211,2025-06-01,Transport,Bus,4400,Simulated transaction
+1212,2025-06-01,Food,Restaurant,24400,Simulated transaction
+1213,2025-06-02,Entertainment,Cinema,18000,Simulated transaction
+1214,2025-06-02,Entertainment,Cinema,9100,Simulated transaction
+1215,2025-06-03,Shopping,Daiso,42400,Simulated transaction
+1216,2025-06-03,Entertainment,Game Center,21600,Simulated transaction
+1217,2025-06-03,Transport,Taxi,3000,Simulated transaction
+1218,2025-06-05,Transport,Bus,2900,Simulated transaction
+1219,2025-06-07,Entertainment,Game Center,9700,Simulated transaction
+1220,2025-06-07,Transport,Taxi,1800,Simulated transaction
+1221,2025-06-07,Transport,Bus,4800,Simulated transaction
+1222,2025-06-07,Education,Stationery Store,44200,Simulated transaction
+1223,2025-06-08,Education,Bookstore,33400,Simulated transaction
+1224,2025-06-08,Shopping,Coupang,41000,Simulated transaction
+1225,2025-06-08,Transport,Bus,6100,Simulated transaction
+1226,2025-06-08,Transport,Taxi,3500,Simulated transaction
+1227,2025-06-09,Shopping,Shopping Mall,39300,Simulated transaction
+1228,2025-06-09,Shopping,Shopping Mall,18300,Simulated transaction
+1229,2025-06-10,Food,Cafe,24100,Simulated transaction
+1230,2025-06-10,Food,Cafe,8500,Simulated transaction
+1231,2025-06-10,Food,Cafe,25100,Simulated transaction
+1232,2025-06-11,Shopping,Shopping Mall,57100,Simulated transaction
+1233,2025-06-11,Food,Restaurant,4900,Simulated transaction
+1234,2025-06-11,Entertainment,Netflix,10900,Simulated transaction
+1235,2025-06-11,Food,Restaurant,14100,Simulated transaction
+1236,2025-06-12,Entertainment,Cinema,20900,Simulated transaction
+1237,2025-06-12,Shopping,Shopping Mall,66600,Simulated transaction
+1238,2025-06-12,Food,Restaurant,18400,Simulated transaction
+1239,2025-06-13,Food,Restaurant,25500,Simulated transaction
+1240,2025-06-13,Food,Restaurant,17200,Simulated transaction
+1241,2025-06-14,Transport,Bus,2300,Simulated transaction
+1242,2025-06-15,Other,Convenience Store,3900,Simulated transaction
+1243,2025-06-15,Transport,Taxi,5600,Simulated transaction
+1244,2025-06-15,Entertainment,Netflix,16600,Simulated transaction
+1245,2025-06-15,Transport,Taxi,5500,Simulated transaction
+1246,2025-06-15,Other,Convenience Store,19500,Simulated transaction
+1247,2025-06-16,Transport,Bus,2400,Simulated transaction
+1248,2025-06-16,Transport,Bus,1600,Simulated transaction
+1249,2025-06-17,Food,Cafe,13100,Simulated transaction
+1250,2025-06-17,Shopping,Daiso,19800,Simulated transaction
+1251,2025-06-19,Shopping,Shopping Mall,61300,Simulated transaction
+1252,2025-06-21,Other,Convenience Store,9500,Simulated transaction
+1253,2025-06-21,Transport,Bus,2600,Simulated transaction
+1254,2025-06-21,Shopping,Coupang,51500,Simulated transaction
+1255,2025-06-22,Transport,Bus,2600,Simulated transaction
+1256,2025-06-23,Food,Restaurant,3300,Simulated transaction
+1257,2025-06-23,Shopping,Coupang,81000,Simulated transaction
+1258,2025-06-23,Shopping,Shopping Mall,74300,Simulated transaction
+1259,2025-06-24,Transport,Bus,2500,Simulated transaction
+1260,2025-06-24,Entertainment,Netflix,22600,Simulated transaction
+1261,2025-06-24,Transport,Bus,3100,Simulated transaction
+1262,2025-06-25,Transport,Taxi,4300,Simulated transaction
+1263,2025-06-25,Shopping,Daiso,62500,Simulated transaction
+1264,2025-06-25,Other,Pharmacy,11500,Simulated transaction
+1265,2025-06-26,Other,Convenience Store,17600,Simulated transaction
+1266,2025-06-26,Entertainment,Cinema,19400,Simulated transaction
+1267,2025-06-26,Transport,Taxi,6000,Simulated transaction
+1268,2025-06-27,Entertainment,Game Center,16000,Simulated transaction
+1269,2025-06-27,Transport,Taxi,3400,Simulated transaction
+1270,2025-06-28,Food,Cafe,13100,Simulated transaction
+1271,2025-06-28,Transport,Taxi,2700,Simulated transaction
+1272,2025-06-29,Transport,Subway,5700,Simulated transaction
+1273,2025-06-29,Shopping,Shopping Mall,49400,Simulated transaction
+1274,2025-06-30,Transport,Taxi,5100,Simulated transaction
+1275,2025-06-30,Transport,Taxi,4000,Simulated transaction
+1276,2025-06-30,Entertainment,Netflix,5700,Simulated transaction
+1277,2025-06-30,Shopping,Coupang,57400,Simulated transaction
+1278,2025-07-01,Rent,Apartment,264800,Simulated monthly rent
+1279,2025-07-03,Food,CU,14300,Simulated transaction
+1280,2025-07-04,Food,CU,14600,Simulated transaction
+1281,2025-07-04,Food,Cafe,4700,Simulated transaction
+1282,2025-07-05,Entertainment,Cinema,29100,Simulated transaction
+1283,2025-07-05,Entertainment,Game Center,27000,Simulated transaction
+1284,2025-07-05,Entertainment,Game Center,30300,Simulated transaction
+1285,2025-07-06,Transport,Bus,5900,Simulated transaction
+1286,2025-07-06,Other,Pharmacy,2800,Simulated transaction
+1287,2025-07-06,Food,Cafe,14300,Simulated transaction
+1288,2025-07-06,Transport,Bus,5300,Simulated transaction
+1289,2025-07-06,Food,Cafe,15300,Simulated transaction
+1290,2025-07-07,Education,Stationery Store,50300,Simulated transaction
+1291,2025-07-08,Transport,Bus,3600,Simulated transaction
+1292,2025-07-08,Food,CU,6300,Simulated transaction
+1293,2025-07-08,Food,CU,22900,Simulated transaction
+1294,2025-07-08,Food,CU,19700,Simulated transaction
+1295,2025-07-09,Transport,Bus,3300,Simulated transaction
+1296,2025-07-09,Transport,Subway,1800,Simulated transaction
+1297,2025-07-10,Shopping,Coupang,11800,Simulated transaction
+1298,2025-07-10,Food,Restaurant,26000,Simulated transaction
+1299,2025-07-12,Food,Cafe,9500,Simulated transaction
+1300,2025-07-12,Shopping,Coupang,84600,Simulated transaction
+1301,2025-07-12,Entertainment,Netflix,24300,Simulated transaction
+1302,2025-07-12,Transport,Taxi,5100,Simulated transaction
+1303,2025-07-12,Food,Cafe,15500,Simulated transaction
+1304,2025-07-13,Shopping,Daiso,19700,Simulated transaction
+1305,2025-07-13,Food,CU,28600,Simulated transaction
+1306,2025-07-13,Food,Restaurant,14600,Simulated transaction
+1307,2025-07-13,Food,Cafe,23500,Simulated transaction
+1308,2025-07-14,Transport,Subway,4000,Simulated transaction
+1309,2025-07-14,Other,Pharmacy,6700,Simulated transaction
+1310,2025-07-14,Education,Bookstore,8800,Simulated transaction
+1311,2025-07-15,Food,Cafe,14200,Simulated transaction
+1312,2025-07-15,Food,CU,18100,Simulated transaction
+1313,2025-07-17,Entertainment,Netflix,25200,Simulated transaction
+1314,2025-07-17,Entertainment,Netflix,24200,Simulated transaction
+1315,2025-07-17,Food,Cafe,10700,Simulated transaction
+1316,2025-07-17,Food,CU,7100,Simulated transaction
+1317,2025-07-18,Other,Pharmacy,4800,Simulated transaction
+1318,2025-07-19,Transport,Bus,5700,Simulated transaction
+1319,2025-07-19,Entertainment,Cinema,26100,Simulated transaction
+1320,2025-07-20,Transport,Bus,3200,Simulated transaction
+1321,2025-07-20,Food,Cafe,16000,Simulated transaction
+1322,2025-07-20,Food,CU,5500,Simulated transaction
+1323,2025-07-20,Food,Restaurant,24600,Simulated transaction
+1324,2025-07-22,Transport,Taxi,1800,Simulated transaction
+1325,2025-07-22,Shopping,Coupang,64700,Simulated transaction
+1326,2025-07-22,Entertainment,Netflix,21200,Simulated transaction
+1327,2025-07-22,Food,Cafe,18800,Simulated transaction
+1328,2025-07-23,Food,Cafe,25600,Simulated transaction
+1329,2025-07-23,Food,CU,17000,Simulated transaction
+1330,2025-07-23,Education,Bookstore,27700,Simulated transaction
+1331,2025-07-23,Transport,Subway,2500,Simulated transaction
+1332,2025-07-24,Transport,Subway,5300,Simulated transaction
+1333,2025-07-24,Food,Cafe,4600,Simulated transaction
+1334,2025-07-25,Food,CU,8600,Simulated transaction
+1335,2025-07-25,Transport,Taxi,4500,Simulated transaction
+1336,2025-07-25,Other,Pharmacy,13600,Simulated transaction
+1337,2025-07-26,Transport,Taxi,6900,Simulated transaction
+1338,2025-07-26,Other,Pharmacy,7700,Simulated transaction
+1339,2025-07-26,Food,CU,25100,Simulated transaction
+1340,2025-07-27,Food,Cafe,16500,Simulated transaction
+1341,2025-07-28,Shopping,Shopping Mall,83300,Simulated transaction
+1342,2025-07-29,Food,CU,26800,Simulated transaction
+1343,2025-07-30,Food,CU,28900,Simulated transaction
+1344,2025-07-30,Transport,Bus,6900,Simulated transaction
+1345,2025-07-31,Transport,Bus,4500,Simulated transaction
+1346,2025-07-31,Transport,Subway,2700,Simulated transaction
+1347,2025-07-31,Food,Cafe,21900,Simulated transaction
+1348,2025-08-01,Food,Restaurant,17600,Simulated transaction
+1349,2025-08-01,Rent,Apartment,347400,Simulated monthly rent
+1350,2025-08-01,Food,Cafe,18400,Simulated transaction
+1351,2025-08-02,Education,Stationery Store,27800,Simulated transaction
+1352,2025-08-03,Food,Cafe,9800,Simulated transaction
+1353,2025-08-03,Transport,Bus,3400,Simulated transaction
+1354,2025-08-03,Entertainment,Netflix,7900,Simulated transaction
+1355,2025-08-03,Food,CU,7700,Simulated transaction
+1356,2025-08-04,Transport,Subway,4100,Simulated transaction
+1357,2025-08-04,Food,Restaurant,5600,Simulated transaction
+1358,2025-08-04,Shopping,Daiso,33900,Simulated transaction
+1359,2025-08-05,Entertainment,Cinema,17100,Simulated transaction
+1360,2025-08-05,Transport,Bus,1600,Simulated transaction
+1361,2025-08-05,Food,Cafe,17700,Simulated transaction
+1362,2025-08-09,Food,Cafe,9400,Simulated transaction
+1363,2025-08-09,Shopping,Coupang,39900,Simulated transaction
+1364,2025-08-09,Transport,Taxi,4500,Simulated transaction
+1365,2025-08-09,Transport,Bus,1400,Simulated transaction
+1366,2025-08-09,Transport,Taxi,3600,Simulated transaction
+1367,2025-08-10,Shopping,Shopping Mall,12700,Simulated transaction
+1368,2025-08-10,Food,Cafe,2500,Simulated transaction
+1369,2025-08-11,Entertainment,Game Center,20700,Simulated transaction
+1370,2025-08-12,Transport,Bus,3900,Simulated transaction
+1371,2025-08-13,Food,Cafe,18500,Simulated transaction
+1372,2025-08-14,Transport,Subway,3300,Simulated transaction
+1373,2025-08-16,Transport,Bus,1500,Simulated transaction
+1374,2025-08-16,Food,CU,3300,Simulated transaction
+1375,2025-08-17,Shopping,Daiso,42100,Simulated transaction
+1376,2025-08-17,Shopping,Daiso,8400,Simulated transaction
+1377,2025-08-19,Entertainment,Game Center,10300,Simulated transaction
+1378,2025-08-19,Food,Cafe,17900,Simulated transaction
+1379,2025-08-20,Shopping,Coupang,41000,Simulated transaction
+1380,2025-08-20,Transport,Subway,1600,Simulated transaction
+1381,2025-08-20,Shopping,Daiso,25800,Simulated transaction
+1382,2025-08-20,Shopping,Daiso,37800,Simulated transaction
+1383,2025-08-21,Transport,Taxi,1200,Simulated transaction
+1384,2025-08-21,Shopping,Coupang,47200,Simulated transaction
+1385,2025-08-21,Food,CU,15000,Simulated transaction
+1386,2025-08-22,Food,CU,6100,Simulated transaction
+1387,2025-08-22,Food,Cafe,5200,Simulated transaction
+1388,2025-08-23,Shopping,Daiso,15000,Simulated transaction
+1389,2025-08-23,Shopping,Daiso,51100,Simulated transaction
+1390,2025-08-24,Food,CU,5400,Simulated transaction
+1391,2025-08-24,Transport,Taxi,3700,Simulated transaction
+1392,2025-08-25,Transport,Bus,4300,Simulated transaction
+1393,2025-08-25,Food,Cafe,5900,Simulated transaction
+1394,2025-08-25,Food,Restaurant,6700,Simulated transaction
+1395,2025-08-25,Shopping,Daiso,59400,Simulated transaction
+1396,2025-08-27,Other,Pharmacy,12600,Simulated transaction
+1397,2025-08-27,Transport,Subway,4100,Simulated transaction
+1398,2025-08-28,Food,Restaurant,17100,Simulated transaction
+1399,2025-08-29,Transport,Bus,4300,Simulated transaction
+1400,2025-08-30,Food,Cafe,10700,Simulated transaction
+1401,2025-08-30,Education,Bookstore,15100,Simulated transaction
+1402,2025-08-30,Food,CU,4900,Simulated transaction
+1403,2025-08-31,Food,Cafe,12600,Simulated transaction
+1404,2025-09-01,Transport,Bus,6200,Simulated transaction
+1405,2025-09-01,Rent,Apartment,334600,Simulated monthly rent
+1406,2025-09-02,Transport,Taxi,6500,Simulated transaction
+1407,2025-09-02,Transport,Bus,6300,Simulated transaction
+1408,2025-09-02,Transport,Taxi,6800,Simulated transaction
+1409,2025-09-02,Entertainment,Game Center,30300,Simulated transaction
+1410,2025-09-03,Shopping,Daiso,12300,Simulated transaction
+1411,2025-09-03,Transport,Subway,3900,Simulated transaction
+1412,2025-09-03,Other,Convenience Store,16700,Simulated transaction
+1413,2025-09-04,Transport,Taxi,2700,Simulated transaction
+1414,2025-09-04,Shopping,Daiso,77900,Simulated transaction
+1415,2025-09-05,Education,Bookstore,27200,Simulated transaction
+1416,2025-09-06,Transport,Subway,5600,Simulated transaction
+1417,2025-09-06,Food,Cafe,11200,Simulated transaction
+1418,2025-09-06,Entertainment,Netflix,15500,Simulated transaction
+1419,2025-09-06,Food,Cafe,3700,Simulated transaction
+1420,2025-09-06,Transport,Bus,6600,Simulated transaction
+1421,2025-09-07,Food,Restaurant,28100,Simulated transaction
+1422,2025-09-07,Transport,Subway,6800,Simulated transaction
+1423,2025-09-07,Shopping,Daiso,47400,Simulated transaction
+1424,2025-09-08,Transport,Subway,6300,Simulated transaction
+1425,2025-09-08,Food,Cafe,24400,Simulated transaction
+1426,2025-09-08,Shopping,Daiso,57800,Simulated transaction
+1427,2025-09-09,Transport,Taxi,2900,Simulated transaction
+1428,2025-09-09,Transport,Subway,3300,Simulated transaction
+1429,2025-09-09,Food,Cafe,18600,Simulated transaction
+1430,2025-09-10,Transport,Bus,3200,Simulated transaction
+1431,2025-09-10,Entertainment,Game Center,32100,Simulated transaction
+1432,2025-09-11,Other,Pharmacy,5700,Simulated transaction
+1433,2025-09-11,Entertainment,Netflix,28400,Simulated transaction
+1434,2025-09-11,Shopping,Coupang,45500,Simulated transaction
+1435,2025-09-12,Food,Cafe,4900,Simulated transaction
+1436,2025-09-13,Other,Convenience Store,22000,Simulated transaction
+1437,2025-09-13,Food,Cafe,5600,Simulated transaction
+1438,2025-09-13,Other,Pharmacy,21000,Simulated transaction
+1439,2025-09-13,Shopping,Coupang,84100,Simulated transaction
+1440,2025-09-14,Food,Cafe,22700,Simulated transaction
+1441,2025-09-14,Shopping,Coupang,31400,Simulated transaction
+1442,2025-09-14,Transport,Subway,4000,Simulated transaction
+1443,2025-09-16,Food,Restaurant,18500,Simulated transaction
+1444,2025-09-17,Transport,Subway,3600,Simulated transaction
+1445,2025-09-17,Shopping,Shopping Mall,16100,Simulated transaction
+1446,2025-09-19,Food,Cafe,25500,Simulated transaction
+1447,2025-09-19,Food,Restaurant,12000,Simulated transaction
+1448,2025-09-19,Transport,Bus,6000,Simulated transaction
+1449,2025-09-19,Education,Bookstore,25500,Simulated transaction
+1450,2025-09-20,Shopping,Coupang,90200,Simulated transaction
+1451,2025-09-20,Food,Restaurant,16300,Simulated transaction
+1452,2025-09-21,Entertainment,Netflix,26100,Simulated transaction
+1453,2025-09-22,Other,Convenience Store,19700,Simulated transaction
+1454,2025-09-22,Education,Bookstore,42200,Simulated transaction
+1455,2025-09-22,Food,Restaurant,17700,Simulated transaction
+1456,2025-09-22,Transport,Bus,4900,Simulated transaction
+1457,2025-09-24,Food,Cafe,11800,Simulated transaction
+1458,2025-09-24,Transport,Bus,4700,Simulated transaction
+1459,2025-09-25,Other,Pharmacy,12300,Simulated transaction
+1460,2025-09-25,Food,CU,18500,Simulated transaction
+1461,2025-09-25,Transport,Subway,2400,Simulated transaction
+1462,2025-09-26,Other,Convenience Store,14200,Simulated transaction
+1463,2025-09-26,Food,Cafe,13600,Simulated transaction
+1464,2025-09-26,Food,Cafe,10600,Simulated transaction
+1465,2025-09-26,Shopping,Coupang,41300,Simulated transaction
+1466,2025-09-27,Entertainment,Cinema,14400,Simulated transaction
+1467,2025-09-27,Food,CU,26800,Simulated transaction
+1468,2025-09-28,Food,Cafe,5100,Simulated transaction
+1469,2025-09-28,Education,Stationery Store,52100,Simulated transaction
+1470,2025-09-28,Food,CU,8000,Simulated transaction
+1471,2025-09-29,Food,Restaurant,22100,Simulated transaction
+1472,2025-09-29,Education,Stationery Store,42800,Simulated transaction
+1473,2025-09-29,Food,Cafe,14000,Simulated transaction
+1474,2025-09-30,Food,Cafe,8300,Simulated transaction
+1475,2025-09-30,Food,Restaurant,21500,Simulated transaction
+1476,2025-09-30,Other,Pharmacy,21300,Simulated transaction
+1477,2025-10-01,Rent,Apartment,285500,Simulated monthly rent
+1478,2025-10-01,Entertainment,Cinema,22000,Simulated transaction
+1479,2025-10-01,Other,Convenience Store,13600,Simulated transaction
+1480,2025-10-01,Transport,Bus,3500,Simulated transaction
+1481,2025-10-02,Shopping,Coupang,44300,Simulated transaction
+1482,2025-10-02,Transport,Subway,3300,Simulated transaction
+1483,2025-10-02,Transport,Subway,4900,Simulated transaction
+1484,2025-10-03,Other,Convenience Store,15400,Simulated transaction
+1485,2025-10-03,Food,Restaurant,10900,Simulated transaction
+1486,2025-10-03,Shopping,Daiso,58100,Simulated transaction
+1487,2025-10-04,Food,CU,23900,Simulated transaction
+1488,2025-10-04,Food,Cafe,11500,Simulated transaction
+1489,2025-10-04,Entertainment,Game Center,15200,Simulated transaction
+1490,2025-10-04,Entertainment,Game Center,21100,Simulated transaction
+1491,2025-10-05,Food,Cafe,8700,Simulated transaction
+1492,2025-10-05,Shopping,Coupang,30900,Simulated transaction
+1493,2025-10-05,Shopping,Coupang,80000,Simulated transaction
+1494,2025-10-05,Shopping,Daiso,75600,Simulated transaction
+1495,2025-10-06,Food,Cafe,9200,Simulated transaction
+1496,2025-10-06,Food,Cafe,5000,Simulated transaction
+1497,2025-10-08,Entertainment,Netflix,28200,Simulated transaction
+1498,2025-10-10,Transport,Subway,4900,Simulated transaction
+1499,2025-10-10,Food,Cafe,12600,Simulated transaction
+1500,2025-10-10,Food,Restaurant,7700,Simulated transaction
+1501,2025-10-11,Entertainment,Game Center,12700,Simulated transaction
+1502,2025-10-11,Transport,Taxi,6500,Simulated transaction
+1503,2025-10-11,Food,Restaurant,16100,Simulated transaction
+1504,2025-10-12,Transport,Subway,5700,Simulated transaction
+1505,2025-10-12,Education,Stationery Store,49700,Simulated transaction
+1506,2025-10-12,Food,Cafe,8500,Simulated transaction
+1507,2025-10-13,Transport,Subway,5400,Simulated transaction
+1508,2025-10-14,Transport,Subway,4100,Simulated transaction
+1509,2025-10-14,Food,Restaurant,12900,Simulated transaction
+1510,2025-10-14,Food,CU,14600,Simulated transaction
+1511,2025-10-14,Transport,Bus,2400,Simulated transaction
+1512,2025-10-15,Transport,Subway,6300,Simulated transaction
+1513,2025-10-15,Other,Convenience Store,8200,Simulated transaction
+1514,2025-10-15,Food,CU,7800,Simulated transaction
+1515,2025-10-16,Transport,Taxi,2400,Simulated transaction
+1516,2025-10-17,Food,CU,6700,Simulated transaction
+1517,2025-10-18,Other,Convenience Store,21900,Simulated transaction
+1518,2025-10-19,Food,Restaurant,22200,Simulated transaction
+1519,2025-10-22,Transport,Bus,5200,Simulated transaction
+1520,2025-10-22,Food,CU,13500,Simulated transaction
+1521,2025-10-23,Transport,Subway,5900,Simulated transaction
+1522,2025-10-23,Transport,Bus,6400,Simulated transaction
+1523,2025-10-23,Entertainment,Cinema,6800,Simulated transaction
+1524,2025-10-24,Other,Convenience Store,22000,Simulated transaction
+1525,2025-10-24,Shopping,Shopping Mall,83200,Simulated transaction
+1526,2025-10-24,Food,Cafe,19700,Simulated transaction
+1527,2025-10-25,Shopping,Shopping Mall,82400,Simulated transaction
+1528,2025-10-25,Food,Restaurant,20600,Simulated transaction
+1529,2025-10-25,Shopping,Coupang,69100,Simulated transaction
+1530,2025-10-25,Food,Restaurant,12700,Simulated transaction
+1531,2025-10-25,Food,CU,3300,Simulated transaction
+1532,2025-10-26,Transport,Bus,6600,Simulated transaction
+1533,2025-10-26,Food,Restaurant,13800,Simulated transaction
+1534,2025-10-26,Transport,Subway,5900,Simulated transaction
+1535,2025-10-26,Food,Cafe,3600,Simulated transaction
+1536,2025-10-26,Entertainment,Cinema,17900,Simulated transaction
+1537,2025-10-27,Food,Cafe,19000,Simulated transaction
+1538,2025-10-27,Food,CU,26600,Simulated transaction
+1539,2025-10-28,Entertainment,Cinema,15000,Simulated transaction
+1540,2025-10-28,Food,Cafe,11900,Simulated transaction
+1541,2025-10-28,Shopping,Shopping Mall,44700,Simulated transaction
+1542,2025-10-29,Transport,Taxi,4100,Simulated transaction
+1543,2025-10-29,Shopping,Coupang,31800,Simulated transaction
+1544,2025-10-30,Food,Cafe,19700,Simulated transaction
+1545,2025-10-31,Food,CU,13500,Simulated transaction
+1546,2025-10-31,Food,Cafe,4100,Simulated transaction
+1547,2025-10-31,Shopping,Shopping Mall,76400,Simulated transaction
+1548,2025-10-31,Food,CU,8800,Simulated transaction
+1549,2025-11-01,Rent,Apartment,277500,Simulated monthly rent
+1550,2025-11-01,Transport,Taxi,1400,Simulated transaction
+1551,2025-11-01,Food,CU,3200,Simulated transaction
+1552,2025-11-02,Food,Restaurant,12200,Simulated transaction
+1553,2025-11-02,Transport,Subway,4200,Simulated transaction
+1554,2025-11-02,Shopping,Coupang,44400,Simulated transaction
+1555,2025-11-02,Food,CU,4400,Simulated transaction
+1556,2025-11-03,Transport,Bus,5500,Simulated transaction
+1557,2025-11-03,Shopping,Coupang,34800,Simulated transaction
+1558,2025-11-04,Transport,Bus,2900,Simulated transaction
+1559,2025-11-04,Entertainment,Cinema,26100,Simulated transaction
+1560,2025-11-04,Food,Restaurant,10200,Simulated transaction
+1561,2025-11-05,Transport,Bus,5300,Simulated transaction
+1562,2025-11-05,Transport,Bus,4900,Simulated transaction
+1563,2025-11-05,Food,Restaurant,12500,Simulated transaction
+1564,2025-11-06,Transport,Bus,5300,Simulated transaction
+1565,2025-11-08,Food,CU,22900,Simulated transaction
+1566,2025-11-08,Food,CU,9900,Simulated transaction
+1567,2025-11-08,Shopping,Daiso,28600,Simulated transaction
+1568,2025-11-09,Transport,Subway,3200,Simulated transaction
+1569,2025-11-09,Transport,Subway,2500,Simulated transaction
+1570,2025-11-09,Food,CU,11100,Simulated transaction
+1571,2025-11-09,Food,CU,20300,Simulated transaction
+1572,2025-11-10,Shopping,Shopping Mall,45400,Simulated transaction
+1573,2025-11-10,Transport,Bus,2600,Simulated transaction
+1574,2025-11-13,Transport,Taxi,5400,Simulated transaction
+1575,2025-11-13,Transport,Bus,5100,Simulated transaction
+1576,2025-11-14,Food,Cafe,22200,Simulated transaction
+1577,2025-11-15,Entertainment,Netflix,26700,Simulated transaction
+1578,2025-11-15,Food,Cafe,14100,Simulated transaction
+1579,2025-11-15,Food,CU,10300,Simulated transaction
+1580,2025-11-16,Shopping,Daiso,72000,Simulated transaction
+1581,2025-11-17,Shopping,Daiso,27500,Simulated transaction
+1582,2025-11-17,Transport,Taxi,4000,Simulated transaction
+1583,2025-11-18,Transport,Subway,2600,Simulated transaction
+1584,2025-11-18,Food,CU,16300,Simulated transaction
+1585,2025-11-19,Shopping,Shopping Mall,65600,Simulated transaction
+1586,2025-11-19,Entertainment,Game Center,15700,Simulated transaction
+1587,2025-11-20,Transport,Bus,4100,Simulated transaction
+1588,2025-11-20,Transport,Bus,3800,Simulated transaction
+1589,2025-11-20,Transport,Taxi,5400,Simulated transaction
+1590,2025-11-21,Food,Cafe,17800,Simulated transaction
+1591,2025-11-21,Transport,Bus,3500,Simulated transaction
+1592,2025-11-21,Food,Cafe,12500,Simulated transaction
+1593,2025-11-22,Food,Cafe,4800,Simulated transaction
+1594,2025-11-23,Entertainment,Cinema,10000,Simulated transaction
+1595,2025-11-25,Food,CU,5700,Simulated transaction
+1596,2025-11-27,Transport,Bus,3000,Simulated transaction
+1597,2025-11-27,Food,CU,21000,Simulated transaction
+1598,2025-11-27,Transport,Subway,5100,Simulated transaction
+1599,2025-11-27,Shopping,Shopping Mall,35500,Simulated transaction
+1600,2025-11-28,Education,Bookstore,32800,Simulated transaction
+1601,2025-11-28,Entertainment,Cinema,15500,Simulated transaction
+1602,2025-11-28,Transport,Subway,4200,Simulated transaction
+1603,2025-11-29,Entertainment,Netflix,20600,Simulated transaction
+1604,2025-11-30,Transport,Subway,2000,Simulated transaction
+1605,2025-12-01,Rent,Apartment,346700,Simulated monthly rent
+1606,2025-12-01,Other,Pharmacy,4400,Simulated transaction
+1607,2025-12-02,Shopping,Coupang,25100,Simulated transaction
+1608,2025-12-03,Transport,Taxi,3700,Simulated transaction
+1609,2025-12-03,Transport,Taxi,4100,Simulated transaction
+1610,2025-12-03,Transport,Taxi,4100,Simulated transaction
+1611,2025-12-03,Transport,Taxi,2500,Simulated transaction
+1612,2025-12-05,Transport,Taxi,4000,Simulated transaction
+1613,2025-12-06,Food,CU,17000,Simulated transaction
+1614,2025-12-06,Other,Convenience Store,11200,Simulated transaction
+1615,2025-12-06,Education,Stationery Store,24300,Simulated transaction
+1616,2025-12-06,Shopping,Shopping Mall,50900,Simulated transaction
+1617,2025-12-06,Entertainment,Netflix,20600,Simulated transaction
+1618,2025-12-07,Transport,Bus,3800,Simulated transaction
+1619,2025-12-07,Transport,Taxi,3000,Simulated transaction
+1620,2025-12-08,Other,Convenience Store,12400,Simulated transaction
+1621,2025-12-08,Food,CU,10200,Simulated transaction
+1622,2025-12-09,Entertainment,Game Center,18000,Simulated transaction
+1623,2025-12-09,Entertainment,Cinema,22800,Simulated transaction
+1624,2025-12-09,Food,CU,10700,Simulated transaction
+1625,2025-12-09,Food,CU,8300,Simulated transaction
+1626,2025-12-10,Transport,Taxi,2300,Simulated transaction
+1627,2025-12-10,Food,Restaurant,12100,Simulated transaction
+1628,2025-12-10,Food,Restaurant,12400,Simulated transaction
+1629,2025-12-10,Education,Bookstore,16800,Simulated transaction
+1630,2025-12-11,Entertainment,Cinema,19600,Simulated transaction
+1631,2025-12-11,Food,CU,4600,Simulated transaction
+1632,2025-12-12,Transport,Bus,4600,Simulated transaction
+1633,2025-12-12,Entertainment,Game Center,23200,Simulated transaction
+1634,2025-12-13,Other,Pharmacy,7800,Simulated transaction
+1635,2025-12-13,Food,Restaurant,13800,Simulated transaction
+1636,2025-12-13,Transport,Bus,3800,Simulated transaction
+1637,2025-12-13,Entertainment,Cinema,20300,Simulated transaction
+1638,2025-12-13,Food,CU,11600,Simulated transaction
+1639,2025-12-14,Education,Stationery Store,7100,Simulated transaction
+1640,2025-12-14,Food,CU,11100,Simulated transaction
+1641,2025-12-14,Shopping,Coupang,39600,Simulated transaction
+1642,2025-12-14,Shopping,Coupang,20800,Simulated transaction
+1643,2025-12-14,Food,Cafe,13100,Simulated transaction
+1644,2025-12-15,Food,Restaurant,10300,Simulated transaction
+1645,2025-12-15,Transport,Taxi,4700,Simulated transaction
+1646,2025-12-15,Transport,Bus,2100,Simulated transaction
+1647,2025-12-16,Shopping,Daiso,13400,Simulated transaction
+1648,2025-12-16,Food,Cafe,3800,Simulated transaction
+1649,2025-12-17,Shopping,Shopping Mall,18300,Simulated transaction
+1650,2025-12-17,Transport,Subway,2600,Simulated transaction
+1651,2025-12-17,Shopping,Shopping Mall,66100,Simulated transaction
+1652,2025-12-18,Transport,Taxi,4800,Simulated transaction
+1653,2025-12-19,Food,Restaurant,14100,Simulated transaction
+1654,2025-12-20,Transport,Taxi,1800,Simulated transaction
+1655,2025-12-20,Food,Restaurant,14000,Simulated transaction
+1656,2025-12-20,Food,CU,11200,Simulated transaction
+1657,2025-12-21,Food,Restaurant,19200,Simulated transaction
+1658,2025-12-21,Entertainment,Netflix,21000,Simulated transaction
+1659,2025-12-21,Transport,Bus,3300,Simulated transaction
+1660,2025-12-22,Shopping,Coupang,25800,Simulated transaction
+1661,2025-12-23,Food,Cafe,4800,Simulated transaction
+1662,2025-12-23,Food,CU,9100,Simulated transaction
+1663,2025-12-24,Education,Stationery Store,4900,Simulated transaction
+1664,2025-12-24,Food,CU,10800,Simulated transaction
+1665,2025-12-24,Shopping,Coupang,40100,Simulated transaction
+1666,2025-12-24,Food,Cafe,8200,Simulated transaction
+1667,2025-12-25,Shopping,Daiso,63700,Simulated transaction
+1668,2025-12-26,Food,Cafe,16800,Simulated transaction
+1669,2025-12-26,Food,CU,4100,Simulated transaction
+1670,2025-12-26,Transport,Bus,1400,Simulated transaction
+1671,2025-12-27,Food,Restaurant,20200,Simulated transaction
+1672,2025-12-27,Other,Pharmacy,12200,Simulated transaction
+1673,2025-12-27,Food,Cafe,19200,Simulated transaction
+1674,2025-12-28,Entertainment,Cinema,12100,Simulated transaction
+1675,2025-12-28,Entertainment,Game Center,14600,Simulated transaction
+1676,2025-12-28,Transport,Taxi,3700,Simulated transaction
+1677,2025-12-29,Other,Pharmacy,10200,Simulated transaction
+1678,2025-12-30,Food,Cafe,14900,Simulated transaction
+1679,2025-12-30,Entertainment,Game Center,6500,Simulated transaction
+1680,2025-12-30,Transport,Taxi,1400,Simulated transaction

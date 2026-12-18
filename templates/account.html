@@ -1,0 +1,75 @@
+
+{% extends "auth_base.html" %}
+
+{% block title %}
+
+My Account | SmartSpend
+
+{% endblock %}
+
+{% block content %}
+
+<h2>Welcome, {{ current_user.name }}!</h2>
+
+<p class="subtitle">
+
+    You have successfully signed in.
+
+</p>
+
+<div class="account-information">
+
+    <h3>Account Information</h3>
+
+    <p>
+
+        <strong>Name:</strong>
+
+        {{ current_user.name }}
+
+    </p>
+
+    <p>
+
+        <strong>Email:</strong>
+
+        {{ current_user.email }}
+
+    </p>
+
+    <p>
+
+        <strong>Account Status:</strong>
+
+        Active
+
+    </p>
+
+</div>
+
+<p class="auth-link">
+
+    <a href="{{ url_for('home') }}">
+
+        Return to Dashboard
+
+    </a>
+
+</p>
+<form method="POST"
+      action="{{ url_for('auth.logout') }}">
+
+    <input type="hidden"
+           name="csrf_token"
+           value="{{ csrf_token() }}">
+
+    <button type="submit"
+            class="auth-button logout-button">
+
+        Sign Out
+
+    </button>
+
+</form>
+
+{% endblock %}

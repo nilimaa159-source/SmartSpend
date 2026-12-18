@@ -1,0 +1,13 @@
+transaction_id,date,merchant,amount,description
+BANK001,2026-12-01,CU,4500,Convenience store purchase
+BANK002,2026-12-01,Apartment,300000,Monthly rent
+BANK003,2026-12-01,Bus,1500,Bus transportation
+BANK004,2026-12-02,Starbucks,6500,Coffee purchase
+BANK005,2026-12-02,Coupang,35000,Online shopping
+BANK006,2026-12-02,Daiso,12000,Household products
+BANK007,2026-12-03,Subway,1600,Transportation
+BANK008,2026-12-03,Netflix,13500,Monthly subscription
+BANK009,2026-12-03,Kyobo Bookstore,25000,Book purchase
+BANK010,2026-12-03,Pharmacy,8000,Medicine purchase
+BANK011,2026-12-04,Restaurant,15000,Lunch
+BANK012,2026-12-04,CGV Cinema,14000,Movie ticket

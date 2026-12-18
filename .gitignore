@@ -1,0 +1,68 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Private databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+
+# Environment variables and secret keys
+.env
+.env.*
+!.env.example
+.secret*
+secrets.py
+instance/
+*.pem
+*.key
+
+# Private backups
+backups/
+*.bak
+*.backup
+
+# Bank statements and financial datasets
+bank_data/*
+!bank_data/sample_transactions.csv
+!bank_data/test_import.csv
+
+data/*
+!data/historical_expenses.csv
+!data/ml_dataset.csv
+
+# Private uploads
+uploads/
+exports/
+private/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.swp
+
+# Build files
+build/
+dist/
+*.egg-info/

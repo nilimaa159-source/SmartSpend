@@ -1,0 +1,76 @@
+
+{% extends "auth_base.html" %}
+
+{% block title %}
+
+Login | SmartSpend
+
+{% endblock %}
+
+{% block content %}
+
+<h2>Welcome Back</h2>
+
+<p class="subtitle">
+
+    Sign in to manage your finances.
+
+</p>
+
+<form method="POST"
+      action="{{ url_for('auth.login') }}">
+
+    <input type="hidden"
+           name="csrf_token"
+           value="{{ csrf_token() }}">
+
+    <div class="form-group">
+
+        <label for="email">Email Address</label>
+
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter your email"
+               autocomplete="email"
+               maxlength="254"
+               required>
+
+    </div>
+
+    <div class="form-group">
+
+        <label for="password">Password</label>
+
+        <input type="password"
+               id="password"
+               name="password"
+               placeholder="Enter your password"
+               autocomplete="current-password"
+               maxlength="128"
+               required>
+
+    </div>
+
+    <button type="submit"
+            class="auth-button">
+
+        Sign In
+
+    </button>
+
+</form>
+
+<div class="auth-link">
+
+    Don't have an account?
+
+    <a href="{{ url_for('auth.register') }}">
+
+        Create Account
+
+    </a>
+
+</div>
+
+{% endblock %}

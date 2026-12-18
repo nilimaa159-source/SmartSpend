@@ -1,0 +1,409 @@
+
+/* ===================================
+   SMARTSPEND FINAL UI
+   Modern FinTech Design
+=================================== */
+
+/* Section headings */
+
+.fintech-main .section h2 {
+    font-size: 22px;
+    font-weight: 750;
+    margin: 0 0 22px;
+    color: #14243c;
+}
+
+.fintech-main .section {
+    scroll-margin-top: 24px;
+}
+
+/* Form labels */
+
+.fintech-main label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+    margin-top: 12px;
+}
+
+/* Input fields */
+
+.fintech-main input:not([type="hidden"]),
+.fintech-main select,
+.fintech-main textarea {
+    width: 100%;
+    min-height: 46px;
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: #1e293b;
+    font-size: 15px;
+    transition: border-color 0.2s,
+                background 0.2s,
+                box-shadow 0.2s;
+}
+
+.fintech-main input::placeholder,
+.fintech-main textarea::placeholder {
+    color: #64748b;
+}
+
+.fintech-main input:focus,
+.fintech-main select:focus,
+.fintech-main textarea:focus {
+    background: #ffffff;
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+
+.fintech-main textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Primary buttons */
+
+.fintech-main .section button[type="submit"] {
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.fintech-main .section button[type="submit"]:hover {
+    background: #1d4ed8;
+}
+
+.fintech-main .reset-btn {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.fintech-main .reset-btn:hover {
+    background: #e2e8f0;
+}
+
+/* Transaction history */
+
+#transactions .table-container {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow-x: auto;
+}
+
+#transactions table {
+    width: 100%;
+    min-width: 800px;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#transactions th {
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 16px;
+    white-space: nowrap;
+}
+
+#transactions td {
+    padding: 16px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+#transactions tr:last-child td {
+    border-bottom: none;
+}
+
+#transactions tr:hover td {
+    background: #f8fafc;
+}
+
+#transactions td:nth-child(2) {
+    font-weight: 600;
+}
+
+#transactions td:nth-child(4) {
+    color: #14243c;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Transaction source labels */
+
+.fintech-main .source-bank {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.fintech-main .source-manual {
+    display: inline-block;
+    background: #f1f5f9;
+    color: #475569;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Edit and delete buttons */
+
+.fintech-main .actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fintech-main .actions form {
+    margin: 0;
+    padding: 0;
+}
+
+.fintech-main .actions .edit-btn {
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.fintech-main .actions .edit-btn:hover {
+    background: #dbeafe;
+}
+
+.fintech-main .actions button.delete-btn {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fintech-main .actions button.delete-btn:hover {
+    background: #fee2e2;
+}
+
+/* Bank upload section */
+
+.fintech-main .bank-upload-form {
+    background: #f8fafc;
+    border: 2px dashed #93c5fd;
+    border-radius: 16px;
+    padding: 30px;
+}
+
+.fintech-main .bank-upload-form:hover {
+    border-color: #2563eb;
+}
+
+.fintech-main .bank-upload-icon {
+    font-size: 48px;
+}
+
+.fintech-main .bank-import-button {
+    background: #2563eb;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.fintech-main .bank-information {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+}
+
+/* Recommendations */
+
+.fintech-main .recommendation-card {
+    border-radius: 14px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.fintech-main .recommendation-content p {
+    line-height: 1.7;
+}
+
+/* Simulator */
+
+.fintech-main .simulation-result {
+    background: #f8fafc;
+    border-radius: 14px;
+}
+
+.fintech-main .simulation-card {
+    border-radius: 12px;
+    background: white;
+}
+
+.fintech-main .simulation-card h3 {
+    font-weight: 800;
+}
+
+/* Budget alert */
+
+.fintech-main .budget-alert-container {
+    max-width: 1400px;
+    padding: 0;
+}
+
+.fintech-main .budget-alert {
+    border-radius: 14px;
+}
+
+/* Account buttons */
+
+.fintech-main .profile-button {
+    background: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    font-weight: 600;
+    border-radius: 9px;
+}
+
+.fintech-main .signout-button {
+    background: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+    font-weight: 600;
+    border-radius: 9px;
+}
+
+.fintech-main .signout-button:hover {
+    background: #fee2e2;
+}
+
+/* Keyboard accessibility */
+
+.fintech-main button:focus-visible,
+.fintech-main a:focus-visible,
+.sidebar-nav a:focus-visible {
+    outline: 3px solid #60a5fa;
+    outline-offset: 3px;
+}
+
+/* Prevent long values breaking layouts */
+
+.fintech-main .amount,
+.fintech-main .prediction-card,
+.fintech-main .ml-card,
+.fintech-main .recommendation-content {
+    overflow-wrap: anywhere;
+}
+
+/* Tablet layout */
+
+@media (max-width: 1050px) {
+
+    .fintech-main .recommendations-grid,
+    .fintech-main .simulation-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .fintech-main {
+        padding: 12px;
+    }
+
+    .fintech-main .section {
+        padding: 16px;
+        margin-bottom: 16px;
+    }
+
+    .fintech-main .section h2 {
+        font-size: 19px;
+    }
+
+    .fintech-main .section button[type="submit"] {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .fintech-main .actions button.delete-btn {
+        width: auto;
+        margin-top: 0;
+    }
+
+    .fintech-main .reset-btn {
+        display: inline-block;
+        margin: 10px 0 0;
+    }
+
+    .fintech-main .bank-upload-form {
+        padding: 16px;
+    }
+
+    .fintech-main .bank-results-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fintech-main .recommendation-card {
+        padding: 15px;
+    }
+
+    .fintech-main .user-actions {
+        width: 100%;
+    }
+
+    .fintech-main .user-navbar {
+        padding: 16px;
+    }
+
+    .fintech-main .prediction-chart-wrapper,
+    .fintech-main .ml-chart-wrapper {
+        height: 250px;
+    }
+
+    #transactions th,
+    #transactions td {
+        padding: 12px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .fintech-main *,
+    .fintech-sidebar * {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .fintech-main .recommendation-card:hover {
+        transform: none;
+    }
+}

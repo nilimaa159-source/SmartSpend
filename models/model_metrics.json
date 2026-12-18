@@ -1,0 +1,19 @@
+{
+    "model": "Linear Regression",
+    "data_type": "Simulated",
+    "training_months": 19,
+    "testing_months": 5,
+    "training_observations": 559,
+    "testing_observations": 148,
+    "statistical_model": {
+        "MAE": 990366.0810810811,
+        "RMSE": 2047440.8969912112,
+        "R2": -54.607686372674586
+    },
+    "machine_learning_model": {
+        "MAE": 169221.81756756757,
+        "RMSE": 195761.81669964982,
+        "R2": 0.49164388553329064
+    },
+    "mae_improvement_percent": 82.91320544996397
+}

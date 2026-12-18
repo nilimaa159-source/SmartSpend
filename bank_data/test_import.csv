@@ -1,0 +1,4 @@
+transaction_id,date,merchant,amount,description
+TEST001,2026-12-04,Starbucks,5500,Test coffee purchase
+TEST002,2026-12-04,Daiso,10000,Test shopping purchase
+TEST003,2026-12-04,Bus,-1500,Invalid amount test
